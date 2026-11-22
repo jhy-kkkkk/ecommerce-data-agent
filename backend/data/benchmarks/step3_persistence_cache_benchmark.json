@@ -1,0 +1,40 @@
+{
+  "timestamp": "2026-11-22T17:28:41",
+  "restart_recovery": {
+    "threads": 20,
+    "inmemory_recovery_rate": 0.0,
+    "sqlite_recovery_rate": 100.0,
+    "sqlite_executed_count": 20,
+    "checkpoint_write_p50_ms": 9.65,
+    "checkpoint_write_p95_ms": 29.4,
+    "restart_resume_p50_ms": 9.01,
+    "restart_resume_p95_ms": 12.31
+  },
+  "concurrent_idempotency": {
+    "rounds": 10,
+    "concurrency": 32,
+    "total_requests": 320,
+    "succeeded": 10,
+    "rejected_409": 310,
+    "duplicate_writes": 0,
+    "interception_rate": 100.0,
+    "p50_ms": 15.69,
+    "p95_ms": 95.94
+  },
+  "embedding_cache": {
+    "skipped": false,
+    "total_queries": 24,
+    "unique_queries": 6,
+    "api_calls_before": 24,
+    "api_calls_after": 6,
+    "api_saved_pct": 75.0,
+    "cache_hit_rate_pct": 75.0,
+    "nocache_wall_ms": 48179.16,
+    "cached_wall_ms": 8919.44,
+    "wall_saved_pct": 81.49,
+    "nocache_p50_ms": 1480.54,
+    "nocache_p95_ms": 3138.54,
+    "cached_p50_ms": 0.15,
+    "cached_p95_ms": 1413.56
+  }
+}

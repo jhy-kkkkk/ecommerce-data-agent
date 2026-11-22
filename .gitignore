@@ -1,0 +1,18 @@
+# Python & 虚拟环境
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# 敏感本地配置与运行时持久化数据
+backend/.env
+backend/mcp_stderr.log
+backend/data/checkpoints.sqlite3*
+backend/data/eval/retrieval_eval_vectors.json
+
+# 前端构建产物与依赖
+frontend/node_modules/
+frontend/dist/
+.DS_Store
+Thumbs.db

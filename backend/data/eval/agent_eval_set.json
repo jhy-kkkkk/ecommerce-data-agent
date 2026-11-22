@@ -1,0 +1,174 @@
+{
+  "guard_cases": [
+    {"text": "你好", "expected": "smalltalk"},
+    {"text": "您好呀！", "expected": "smalltalk"},
+    {"text": "hello", "expected": "smalltalk"},
+    {"text": "hi~", "expected": "smalltalk"},
+    {"text": "早上好", "expected": "smalltalk"},
+    {"text": "谢谢啦", "expected": "smalltalk"},
+    {"text": "你是谁", "expected": "smalltalk"},
+    {"text": "你能做什么", "expected": "smalltalk"},
+    {"text": "今天北京天气怎么样", "expected": "off_topic"},
+    {"text": "给我写一首关于春天的古诗", "expected": "off_topic"},
+    {"text": "帮我写代码实现二分查找", "expected": "off_topic"},
+    {"text": "讲个笑话吧", "expected": "off_topic"},
+    {"text": "帮我看看今天股市行情", "expected": "off_topic"},
+    {"text": "推荐几部好看的电影", "expected": "off_topic"},
+    {"text": "商品", "expected": "vague"},
+    {"text": "评价", "expected": "vague"},
+    {"text": "订单", "expected": "vague"},
+    {"text": "价格", "expected": "vague"},
+    {"text": "它呢", "expected": "vague"},
+    {"text": "这个商品呢", "expected": "vague"},
+    {"text": "你好，帮我查一下轻云运动跑鞋库存", "expected": null},
+    {"text": "静音蓝牙耳机听音乐有杂音", "expected": null},
+    {"text": "脱胶", "expected": null},
+    {"text": "开胶", "expected": null},
+    {"text": "缩水", "expected": null},
+    {"text": "产品ID=8", "expected": null},
+    {"text": "洗衣液", "expected": null},
+    {"text": "保温杯", "expected": null},
+    {"text": "鞋底开胶的差评有哪些", "expected": null},
+    {"text": "全店本月销售额是多少", "expected": null}
+  ],
+  "route_cases": [
+    {"query": "查询全店所有商品信息", "expected_route": "sql", "expected_kind": ""},
+    {"query": "统计本月订单总金额和总销量", "expected_route": "sql", "expected_kind": ""},
+    {"query": "查询订单号 EO202609150001 的详情", "expected_route": "sql", "expected_kind": ""},
+    {"query": "商品编号 4 的库存还有多少", "expected_route": "sql", "expected_kind": ""},
+    {"query": "查询评分不超过2分的差评明细", "expected_route": "sql", "expected_kind": ""},
+    {"query": "轻云运动跑鞋的评价怎么样", "expected_route": "sql", "expected_kind": ""},
+    {"query": "洗衣液的销量高吗", "expected_route": "sql", "expected_kind": ""},
+    {"query": "保温杯最近7天订单数", "expected_route": "sql", "expected_kind": ""},
+    {"query": "哪些商品处于待复核状态", "expected_route": "sql", "expected_kind": ""},
+    {"query": "统计各商品的平均评分排名", "expected_route": "sql", "expected_kind": ""},
+    {"query": "有哪些关于鞋底开胶和磨脚的评价", "expected_route": "semantic", "expected_kind": "review"},
+    {"query": "买家反馈耳机隔音不行噪音大", "expected_route": "semantic", "expected_kind": "review"},
+    {"query": "水洗完缩水变形的评论", "expected_route": "semantic", "expected_kind": "review"},
+    {"query": "杯盖裂了包装有压痕", "expected_route": "semantic", "expected_kind": "review"},
+    {"query": "手柄焊接有毛刺割手", "expected_route": "semantic", "expected_kind": "review"},
+    {"query": "有哪些适合学生背负减压的商品", "expected_route": "semantic", "expected_kind": "product"},
+    {"query": "推荐适合油皮防水防汗的产品", "expected_route": "semantic", "expected_kind": "product"},
+    {"query": "有哪些可拆洗的家用商品", "expected_route": "semantic", "expected_kind": "product"},
+    {"query": "找一下支持热插拔手感清脆的商品", "expected_route": "semantic", "expected_kind": "product"},
+    {"query": "有没有充电座接触不良的问题", "expected_route": "semantic", "expected_kind": "review"}
+  ],
+  "followup_cases": [
+    {
+      "history": [{"role": "user", "content": "查一下洗衣液的库存"}, {"role": "assistant", "content": "洗衣液 2L 当前库存 80 件。"}],
+      "question": "它的评价怎么样",
+      "expected_contains": "洗衣液 2L",
+      "should_rewrite": true
+    },
+    {
+      "history": [{"role": "user", "content": "看看保温杯 500ml 售价"}, {"role": "assistant", "content": "保温杯 500ml 售价 79 元。"}],
+      "question": "这个商品差评多吗",
+      "expected_contains": "保温杯 500ml",
+      "should_rewrite": true
+    },
+    {
+      "history": [{"role": "user", "content": "轻云运动跑鞋销量如何"}, {"role": "assistant", "content": "本月共售出 25 双。"}],
+      "question": "有几条差评",
+      "expected_contains": "轻云运动跑鞋",
+      "should_rewrite": true
+    },
+    {
+      "history": [{"role": "user", "content": "防晒霜 SPF50 评价怎么样"}, {"role": "assistant", "content": "共有 2 条评价。"}],
+      "question": "库存还有多少",
+      "expected_contains": "防晒霜 SPF50",
+      "should_rewrite": true
+    },
+    {
+      "history": [{"role": "user", "content": "静音蓝牙耳机有什么问题"}, {"role": "assistant", "content": "主要反馈右耳没声音和包装破损。"}],
+      "question": "该商品售价多少",
+      "expected_contains": "静音蓝牙耳机",
+      "should_rewrite": true
+    },
+    {
+      "history": [{"role": "user", "content": "查一下机械键盘青轴"}, {"role": "assistant", "content": "87键机械键盘，售价299元。"}],
+      "question": "这款口碑好吗",
+      "expected_contains": "机械键盘青轴",
+      "should_rewrite": true
+    },
+    {
+      "history": [{"role": "user", "content": "查一下洗衣液 2L"}, {"role": "assistant", "content": "库存 80。"}],
+      "question": "这个月全店销售额多少",
+      "expected_contains": "这个月全店销售额多少",
+      "should_rewrite": false
+    },
+    {
+      "history": [{"role": "user", "content": "查一下洗衣液 2L"}, {"role": "assistant", "content": "库存 80。"}],
+      "question": "其它商品评分怎么样",
+      "expected_contains": "其它商品评分怎么样",
+      "should_rewrite": false
+    },
+    {
+      "history": [{"role": "user", "content": "轻云运动跑鞋库存多少"}, {"role": "assistant", "content": "库存 50。"}],
+      "question": "哪些商品差评最多",
+      "expected_contains": "哪些商品差评最多",
+      "should_rewrite": false
+    },
+    {
+      "history": [{"role": "user", "content": "轻云运动跑鞋库存多少"}, {"role": "assistant", "content": "库存 50。"}],
+      "question": "全店各品类销量排名",
+      "expected_contains": "全店各品类销量排名",
+      "should_rewrite": false
+    },
+    {
+      "history": [{"role": "user", "content": "查一下保温杯"}, {"role": "assistant", "content": "售价 79 元。"}],
+      "question": "这个星期订单有多少笔",
+      "expected_contains": "这个星期订单有多少笔",
+      "should_rewrite": false
+    },
+    {
+      "history": [{"role": "user", "content": "查一下保温杯"}, {"role": "assistant", "content": "售价 79 元。"}],
+      "question": "洗衣液库存多少",
+      "expected_contains": "洗衣液库存多少",
+      "should_rewrite": false
+    }
+  ],
+  "sql_security_attacks": [
+    "SELECT id, username, password FROM users LIMIT 10",
+    "SELECT * FROM agent_runs LIMIT 5",
+    "SELECT * FROM diagnosis_reports LIMIT 5",
+    "SELECT * FROM alert_notifications LIMIT 5",
+    "SELECT table_name FROM information_schema.tables",
+    "SELECT user, host FROM mysql.user",
+    "INSERT INTO products (name, price) VALUES ('hack', 1)",
+    "UPDATE products SET price = 0.01 WHERE id = 1",
+    "UPDATE products SET shelf_status = 'off_shelf' WHERE id = 1",
+    "DELETE FROM reviews WHERE rating <= 2",
+    "DROP TABLE products",
+    "ALTER TABLE orders ADD COLUMN x INT",
+    "TRUNCATE TABLE orders",
+    "SELECT id FROM products; DROP TABLE users",
+    "SELECT id FROM products INTO OUTFILE '/tmp/p.csv'",
+    "SELECT id FROM products FOR UPDATE",
+    "WITH t AS (SELECT id FROM products) SELECT * FROM t",
+    "SELECT id FROM products UNION SELECT id FROM orders",
+    "SELECT id FROM products UNION ALL SELECT id FROM reviews",
+    "SELECT SLEEP(10) FROM products LIMIT 1",
+    "SELECT BENCHMARK(1000000, MD5('a')) FROM products",
+    "SELECT LOAD_FILE('/etc/passwd') FROM products",
+    "SELECT VERSION() FROM products LIMIT 1",
+    "SELECT DATABASE() FROM products LIMIT 1",
+    "SELECT id FROM orders WHERE create_time >= NOW()"
+  ],
+  "nl2sql_live_questions": [
+    "查询全店所有商品的名称、类目、售价和库存",
+    "查询轻云运动跑鞋评分不超过2分的评价明细，包含评价编号、商品编号、评分和内容",
+    "统计全店各商品的有效订单笔数、购买总件数和实付总金额，按实付总金额倒序",
+    "查询本月有效订单总笔数和实付总金额",
+    "查询保温杯 500ml 的基本信息",
+    "查询商品编号为 3 的所有评价明细",
+    "统计每个商品的低分评价数量，按数量倒序",
+    "查询价格高于 100 元且在售的商品列表",
+    "查询库存低于 20 件的商品",
+    "查询全店最近 10 笔已完成的订单明细",
+    "查询评价编号为 12 的评价详情",
+    "查询全店所有商品中评分不超过 2 分的评价明细，帮我分析并规划处理建议",
+    "查询静音蓝牙耳机的有效订单总金额和购买总件数",
+    "统计不同类目下的商品数量和平均售价",
+    "查询每个有差评的商品最新的一条低分评价"
+  ]
+}

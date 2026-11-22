@@ -1,0 +1,5608 @@
+{
+  "timestamp": "2026-11-22T17:17:34",
+  "collection_size": 66,
+  "eval_count": 60,
+  "rrf_k": 60,
+  "embedding_total_ms": 5512.15,
+  "modes": {
+    "dense": {
+      "mode": "dense",
+      "overall": {
+        "count": 60,
+        "recall_at_1": 92.5,
+        "recall_at_3": 98.33,
+        "recall_at_5": 98.33,
+        "qualified_recall_at_3": 98.33,
+        "qualified_recall_at_5": 98.33,
+        "mrr_at_5": 0.9722
+      },
+      "by_category": {
+        "spec_exact": {
+          "count": 10,
+          "recall_at_1": 100.0,
+          "recall_at_3": 100.0,
+          "recall_at_5": 100.0,
+          "qualified_recall_at_3": 100.0,
+          "qualified_recall_at_5": 100.0,
+          "mrr_at_5": 1.0
+        },
+        "defect_keyword": {
+          "count": 12,
+          "recall_at_1": 100.0,
+          "recall_at_3": 100.0,
+          "recall_at_5": 100.0,
+          "qualified_recall_at_3": 100.0,
+          "qualified_recall_at_5": 100.0,
+          "mrr_at_5": 1.0
+        },
+        "semantic_colloquial": {
+          "count": 14,
+          "recall_at_1": 100.0,
+          "recall_at_3": 100.0,
+          "recall_at_5": 100.0,
+          "qualified_recall_at_3": 100.0,
+          "qualified_recall_at_5": 100.0,
+          "mrr_at_5": 1.0
+        },
+        "multimodal_image": {
+          "count": 4,
+          "recall_at_1": 100.0,
+          "recall_at_3": 100.0,
+          "recall_at_5": 100.0,
+          "qualified_recall_at_3": 100.0,
+          "qualified_recall_at_5": 100.0,
+          "mrr_at_5": 1.0
+        },
+        "short_code_hard": {
+          "count": 15,
+          "recall_at_1": 86.67,
+          "recall_at_3": 93.33,
+          "recall_at_5": 93.33,
+          "qualified_recall_at_3": 93.33,
+          "qualified_recall_at_5": 93.33,
+          "mrr_at_5": 0.8889
+        },
+        "multi_target_hard": {
+          "count": 5,
+          "recall_at_1": 50.0,
+          "recall_at_3": 100.0,
+          "recall_at_5": 100.0,
+          "qualified_recall_at_3": 100.0,
+          "qualified_recall_at_5": 100.0,
+          "mrr_at_5": 1.0
+        }
+      },
+      "latency_ms": {
+        "mean": 3.23,
+        "p50": 2.76,
+        "p95": 5.19
+      },
+      "details": [
+        {
+          "id": "Q01",
+          "category": "spec_exact",
+          "kind": "product",
+          "query": "500ml 不锈钢保温杯",
+          "expected_ids": [
+            4
+          ],
+          "top5_ids": [
+            4,
+            9,
+            12,
+            6,
+            17
+          ],
+          "qualified_ids": [
+            4,
+            9,
+            12,
+            6
+          ],
+          "top1_score": 0.7244892120361328,
+          "first_rank": 1,
+          "mrr": 1.0,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 1.0,
+          "qualified_hit5": 1.0,
+          "elapsed_ms": 6.02
+        },
+        {
+          "id": "Q02",
+          "category": "spec_exact",
+          "kind": "product",
+          "query": "SPF50 防水防汗 油皮",
+          "expected_ids": [
+            9
+          ],
+          "top5_ids": [
+            9,
+            4,
+            2,
+            13,
+            17
+          ],
+          "qualified_ids": [
+            9,
+            4,
+            2
+          ],
+          "top1_score": 0.8085245490074158,
+          "first_rank": 1,
+          "mrr": 1.0,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 1.0,
+          "qualified_hit5": 1.0,
+          "elapsed_ms": 4.0
+        },
+        {
+          "id": "Q03",
+          "category": "spec_exact",
+          "kind": "product",
+          "query": "87键 热插拔 青轴",
+          "expected_ids": [
+            10
+          ],
+          "top5_ids": [
+            10,
+            14,
+            15,
+            16,
+            13
+          ],
+          "qualified_ids": [
+            10,
+            14,
+            15
+          ],
+          "top1_score": 0.8416826128959656,
+          "first_rank": 1,
+          "mrr": 1.0,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 1.0,
+          "qualified_hit5": 1.0,
+          "elapsed_ms": 3.24
+        },
+        {
+          "id": "Q04",
+          "category": "spec_exact",
+          "kind": "product",
+          "query": "2.4G 续航12个月 静音按键",
+          "expected_ids": [
+            16
+          ],
+          "top5_ids": [
+            16,
+            3,
+            18,
+            14,
+            12
+          ],
+          "qualified_ids": [
+            16,
+            3,
+            18,
+            14
+          ],
+          "top1_score": 0.7921947240829468,
+          "first_rank": 1,
+          "mrr": 1.0,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 1.0,
+          "qualified_hit5": 1.0,
+          "elapsed_ms": 5.17
+        },
+        {
+          "id": "Q05",
+          "category": "spec_exact",
+          "kind": "product",
+          "query": "32cm 无涂层 电磁炉燃气灶",
+          "expected_ids": [
+            12
+          ],
+          "top5_ids": [
+            12,
+            16,
+            6,
+            7,
+            18
+          ],
+          "qualified_ids": [
+            12,
+            16,
+            6,
+            7,
+            18
+          ],
+          "top1_score": 0.850659191608429,
+          "first_rank": 1,
+          "mrr": 1.0,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 1.0,
+          "qualified_hit5": 1.0,
+          "elapsed_ms": 3.21
+        },
+        {
+          "id": "Q06",
+          "category": "spec_exact",
+          "kind": "product",
+          "query": "10mm 加厚 收纳绑带",
+          "expected_ids": [
+            11
+          ],
+          "top5_ids": [
+            11,
+            5,
+            17,
+            20,
+            14
+          ],
+          "qualified_ids": [
+            11,
+            5,
+            17,
+            20,
+            14
+          ],
+          "top1_score": 0.7420704364776611,
+          "first_rank": 1,
+          "mrr": 1.0,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 1.0,
+          "qualified_hit5": 1.0,
+          "elapsed_ms": 3.11
+        },
+        {
+          "id": "Q07",
+          "category": "spec_exact",
+          "kind": "product",
+          "query": "6位插孔 独立开关 1.8米",
+          "expected_ids": [
+            14
+          ],
+          "top5_ids": [
+            14,
+            3,
+            10,
+            4,
+            6
+          ],
+          "qualified_ids": [
+            14,
+            3,
+            10,
+            4
+          ],
+          "top1_score": 0.8538503050804138,
+          "first_rank": 1,
+          "mrr": 1.0,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 1.0,
+          "qualified_hit5": 1.0,
+          "elapsed_ms": 2.56
+        },
+        {
+          "id": "Q08",
+          "category": "spec_exact",
+          "kind": "product",
+          "query": "2L 低泡易漂 浓缩机洗",
+          "expected_ids": [
+            8
+          ],
+          "top5_ids": [
+            8,
+            15,
+            20,
+            2,
+            4
+          ],
+          "qualified_ids": [
+            8,
+            15,
+            20,
+            2
+          ],
+          "top1_score": 0.8221999406814575,
+          "first_rank": 1,
+          "mrr": 1.0,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 1.0,
+          "qualified_hit5": 1.0,
+          "elapsed_ms": 2.44
+        },
+        {
+          "id": "Q09",
+          "category": "spec_exact",
+          "kind": "product",
+          "query": "200片 3岁以上 益智",
+          "expected_ids": [
+            7
+          ],
+          "top5_ids": [
+            7,
+            18,
+            6,
+            20,
+            19
+          ],
+          "qualified_ids": [
+            7,
+            18,
+            6,
+            20,
+            19
+          ],
+          "top1_score": 0.8193278908729553,
+          "first_rank": 1,
+          "mrr": 1.0,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 1.0,
+          "qualified_hit5": 1.0,
+          "elapsed_ms": 4.67
+        },
+        {
+          "id": "Q10",
+          "category": "spec_exact",
+          "kind": "product",
+          "query": "90% 白鸭绒 尺码偏小",
+          "expected_ids": [
+            20
+          ],
+          "top5_ids": [
+            20,
+            7,
+            2,
+            15,
+            1
+          ],
+          "qualified_ids": [
+            20,
+            7,
+            2,
+            15,
+            1
+          ],
+          "top1_score": 0.8010362386703491,
+          "first_rank": 1,
+          "mrr": 1.0,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 1.0,
+          "qualified_hit5": 1.0,
+          "elapsed_ms": 2.9
+        },
+        {
+          "id": "Q11",
+          "category": "defect_keyword",
+          "kind": "review",
+          "query": "鞋底开胶 质量差",
+          "expected_ids": [
+            3
+          ],
+          "top5_ids": [
+            3,
+            38,
+            34,
+            4,
+            23
+          ],
+          "qualified_ids": [
+            3,
+            38,
+            34,
+            4,
+            23
+          ],
+          "top1_score": 0.759974479675293,
+          "first_rank": 1,
+          "mrr": 1.0,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 1.0,
+          "qualified_hit5": 1.0,
+          "elapsed_ms": 2.46
+        },
+        {
+          "id": "Q12",
+          "category": "defect_keyword",
+          "kind": "review",
+          "query": "鞋帮磨脚",
+          "expected_ids": [
+            45
+          ],
+          "top5_ids": [
+            45,
+            4,
+            2,
+            3,
+            1
+          ],
+          "qualified_ids": [
+            45,
+            4,
+            2,
+            3,
+            1
+          ],
+          "top1_score": 0.6863540410995483,
+          "first_rank": 1,
+          "mrr": 1.0,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 1.0,
+          "qualified_hit5": 1.0,
+          "elapsed_ms": 2.42
+        },
+        {
+          "id": "Q13",
+          "category": "defect_keyword",
+          "kind": "review",
+          "query": "洗一次缩水严重短了一截",
+          "expected_ids": [
+            6
+          ],
+          "top5_ids": [
+            6,
+            30,
+            43,
+            2,
+            44
+          ],
+          "qualified_ids": [
+            6,
+            30,
+            43,
+            2,
+            44
+          ],
+          "top1_score": 0.7517292499542236,
+          "first_rank": 1,
+          "mrr": 1.0,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 1.0,
+          "qualified_hit5": 1.0,
+          "elapsed_ms": 2.6
+        },
+        {
+          "id": "Q14",
+          "category": "defect_keyword",
+          "kind": "review",
+          "query": "右耳没声音 次品",
+          "expected_ids": [
+            8
+          ],
+          "top5_ids": [
+            8,
+            9,
+            36,
+            46,
+            10
+          ],
+          "qualified_ids": [
+            8,
+            9,
+            36,
+            46,
+            10
+          ],
+          "top1_score": 0.8315274119377136,
+          "first_rank": 1,
+          "mrr": 1.0,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 1.0,
+          "qualified_hit5": 1.0,
+          "elapsed_ms": 4.25
+        },
+        {
+          "id": "Q15",
+          "category": "defect_keyword",
+          "kind": "review",
+          "query": "拉链容易卡住",
+          "expected_ids": [
+            14
+          ],
+          "top5_ids": [
+            14,
+            32,
+            40,
+            23,
+            38
+          ],
+          "qualified_ids": [
+            14,
+            32,
+            40,
+            23,
+            38
+          ],
+          "top1_score": 0.6644315719604492,
+          "first_rank": 1,
+          "mrr": 1.0,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 1.0,
+          "qualified_hit5": 1.0,
+          "elapsed_ms": 3.66
+        },
+        {
+          "id": "Q16",
+          "category": "defect_keyword",
+          "kind": "review",
+          "query": "刀刃有缺口 返修货",
+          "expected_ids": [
+            16
+          ],
+          "top5_ids": [
+            16,
+            23,
+            34,
+            27,
+            18
+          ],
+          "qualified_ids": [
+            16,
+            23,
+            34,
+            27,
+            18
+          ],
+          "top1_score": 0.8671068549156189,
+          "first_rank": 1,
+          "mrr": 1.0,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 1.0,
+          "qualified_hit5": 1.0,
+          "elapsed_ms": 2.6
+        },
+        {
+          "id": "Q17",
+          "category": "defect_keyword",
+          "kind": "review",
+          "query": "少了零件 补发很慢",
+          "expected_ids": [
+            18
+          ],
+          "top5_ids": [
+            18,
+            16,
+            23,
+            36,
+            33
+          ],
+          "qualified_ids": [
+            18,
+            16,
+            23,
+            36,
+            33
+          ],
+          "top1_score": 0.7886192202568054,
+          "first_rank": 1,
+          "mrr": 1.0,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 1.0,
+          "qualified_hit5": 1.0,
+          "elapsed_ms": 2.75
+        },
+        {
+          "id": "Q18",
+          "category": "defect_keyword",
+          "kind": "review",
+          "query": "手柄焊接毛刺割手",
+          "expected_ids": [
+            27
+          ],
+          "top5_ids": [
+            27,
+            16,
+            36,
+            34,
+            32
+          ],
+          "qualified_ids": [
+            27,
+            16
+          ],
+          "top1_score": 0.6970599889755249,
+          "first_rank": 1,
+          "mrr": 1.0,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 1.0,
+          "qualified_hit5": 1.0,
+          "elapsed_ms": 2.53
+        },
+        {
+          "id": "Q19",
+          "category": "defect_keyword",
+          "kind": "review",
+          "query": "XL 穿起来像 M 尺码标错",
+          "expected_ids": [
+            30
+          ],
+          "top5_ids": [
+            30,
+            2,
+            6,
+            26,
+            32
+          ],
+          "qualified_ids": [
+            30,
+            2,
+            6,
+            26,
+            32
+          ],
+          "top1_score": 0.8049891591072083,
+          "first_rank": 1,
+          "mrr": 1.0,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 1.0,
+          "qualified_hit5": 1.0,
+          "elapsed_ms": 4.87
+        },
+        {
+          "id": "Q20",
+          "category": "defect_keyword",
+          "kind": "review",
+          "query": "开关按下去弹不起来",
+          "expected_ids": [
+            32
+          ],
+          "top5_ids": [
+            32,
+            42,
+            36,
+            40,
+            23
+          ],
+          "qualified_ids": [
+            32,
+            42,
+            36,
+            40,
+            23
+          ],
+          "top1_score": 0.7891469597816467,
+          "first_rank": 1,
+          "mrr": 1.0,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 1.0,
+          "qualified_hit5": 1.0,
+          "elapsed_ms": 4.82
+        },
+        {
+          "id": "Q21",
+          "category": "defect_keyword",
+          "kind": "review",
+          "query": "肩带缝线开了",
+          "expected_ids": [
+            38
+          ],
+          "top5_ids": [
+            38,
+            3,
+            34,
+            16,
+            32
+          ],
+          "qualified_ids": [
+            38,
+            3,
+            34,
+            16,
+            32
+          ],
+          "top1_score": 0.7210742831230164,
+          "first_rank": 1,
+          "mrr": 1.0,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 1.0,
+          "qualified_hit5": 1.0,
+          "elapsed_ms": 2.77
+        },
+        {
+          "id": "Q22",
+          "category": "defect_keyword",
+          "kind": "review",
+          "query": "充绒不均匀 一边厚一边薄",
+          "expected_ids": [
+            44
+          ],
+          "top5_ids": [
+            44,
+            43,
+            6,
+            2,
+            32
+          ],
+          "qualified_ids": [
+            44,
+            43,
+            6,
+            2,
+            32
+          ],
+          "top1_score": 0.8492899537086487,
+          "first_rank": 1,
+          "mrr": 1.0,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 1.0,
+          "qualified_hit5": 1.0,
+          "elapsed_ms": 2.54
+        },
+        {
+          "id": "Q23",
+          "category": "semantic_colloquial",
+          "kind": "review",
+          "query": "走久了脚底痛不够柔软",
+          "expected_ids": [
+            4
+          ],
+          "top5_ids": [
+            4,
+            45,
+            2,
+            3,
+            32
+          ],
+          "qualified_ids": [
+            4,
+            45,
+            2,
+            3,
+            32
+          ],
+          "top1_score": 0.5985190272331238,
+          "first_rank": 1,
+          "mrr": 1.0,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 1.0,
+          "qualified_hit5": 1.0,
+          "elapsed_ms": 2.34
+        },
+        {
+          "id": "Q24",
+          "category": "semantic_colloquial",
+          "kind": "review",
+          "query": "穿着太宽松客服让垫鞋垫",
+          "expected_ids": [
+            2
+          ],
+          "top5_ids": [
+            2,
+            4,
+            25,
+            26,
+            30
+          ],
+          "qualified_ids": [
+            2,
+            4,
+            25,
+            26,
+            30
+          ],
+          "top1_score": 0.7391824722290039,
+          "first_rank": 1,
+          "mrr": 1.0,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 1.0,
+          "qualified_hit5": 1.0,
+          "elapsed_ms": 4.93
+        },
+        {
+          "id": "Q25",
+          "category": "semantic_colloquial",
+          "kind": "review",
+          "query": "坐地铁太吵隔音不行",
+          "expected_ids": [
+            9
+          ],
+          "top5_ids": [
+            9,
+            8,
+            35,
+            10,
+            25
+          ],
+          "qualified_ids": [
+            9,
+            8,
+            35,
+            10,
+            25
+          ],
+          "top1_score": 0.6435158252716064,
+          "first_rank": 1,
+          "mrr": 1.0,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 1.0,
+          "qualified_hit5": 1.0,
+          "elapsed_ms": 5.93
+        },
+        {
+          "id": "Q26",
+          "category": "semantic_colloquial",
+          "kind": "review",
+          "query": "底座充不进电接触有问题",
+          "expected_ids": [
+            40
+          ],
+          "top5_ids": [
+            40,
+            32,
+            42,
+            36,
+            31
+          ],
+          "qualified_ids": [
+            40,
+            32,
+            42,
+            36,
+            31
+          ],
+          "top1_score": 0.7411444187164307,
+          "first_rank": 1,
+          "mrr": 1.0,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 1.0,
+          "qualified_hit5": 1.0,
+          "elapsed_ms": 3.39
+        },
+        {
+          "id": "Q27",
+          "category": "semantic_colloquial",
+          "kind": "review",
+          "query": "打开有刺鼻臭味怀疑不达标",
+          "expected_ids": [
+            34
+          ],
+          "top5_ids": [
+            34,
+            26,
+            32,
+            16,
+            19
+          ],
+          "qualified_ids": [
+            34,
+            26,
+            32,
+            16,
+            19
+          ],
+          "top1_score": 0.6311653852462769,
+          "first_rank": 1,
+          "mrr": 1.0,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 1.0,
+          "qualified_hit5": 1.0,
+          "elapsed_ms": 3.06
+        },
+        {
+          "id": "Q28",
+          "category": "semantic_colloquial",
+          "kind": "review",
+          "query": "涂在脸上长闭口闷痘不适合油肌",
+          "expected_ids": [
+            21
+          ],
+          "top5_ids": [
+            21,
+            22,
+            26,
+            25,
+            38
+          ],
+          "qualified_ids": [
+            21,
+            22,
+            26,
+            25,
+            38
+          ],
+          "top1_score": 0.6562113165855408,
+          "first_rank": 1,
+          "mrr": 1.0,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 1.0,
+          "qualified_hit5": 1.0,
+          "elapsed_ms": 4.45
+        },
+        {
+          "id": "Q29",
+          "category": "semantic_colloquial",
+          "kind": "review",
+          "query": "按键坏了失灵正在退货",
+          "expected_ids": [
+            23
+          ],
+          "top5_ids": [
+            23,
+            42,
+            32,
+            16,
+            36
+          ],
+          "qualified_ids": [
+            23,
+            42,
+            32,
+            16,
+            36
+          ],
+          "top1_score": 0.7743315696716309,
+          "first_rank": 1,
+          "mrr": 1.0,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 1.0,
+          "qualified_hit5": 1.0,
+          "elapsed_ms": 3.11
+        },
+        {
+          "id": "Q30",
+          "category": "semantic_colloquial",
+          "kind": "review",
+          "query": "偶尔会卡顿换了新电池正常了",
+          "expected_ids": [
+            36
+          ],
+          "top5_ids": [
+            36,
+            40,
+            42,
+            32,
+            23
+          ],
+          "qualified_ids": [
+            36,
+            40,
+            42,
+            32,
+            23
+          ],
+          "top1_score": 0.6860905885696411,
+          "first_rank": 1,
+          "mrr": 1.0,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 1.0,
+          "qualified_hit5": 1.0,
+          "elapsed_ms": 2.93
+        },
+        {
+          "id": "Q31",
+          "category": "semantic_colloquial",
+          "kind": "review",
+          "query": "按键太松轻轻碰到就乱跳档位",
+          "expected_ids": [
+            42
+          ],
+          "top5_ids": [
+            42,
+            32,
+            36,
+            23,
+            2
+          ],
+          "qualified_ids": [
+            42,
+            32,
+            36,
+            23,
+            2
+          ],
+          "top1_score": 0.6568691730499268,
+          "first_rank": 1,
+          "mrr": 1.0,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 1.0,
+          "qualified_hit5": 1.0,
+          "elapsed_ms": 2.75
+        },
+        {
+          "id": "Q32",
+          "category": "semantic_colloquial",
+          "kind": "review",
+          "query": "收纳支架廉价感太重",
+          "expected_ids": [
+            15
+          ],
+          "top5_ids": [
+            15,
+            2,
+            34,
+            33,
+            32
+          ],
+          "qualified_ids": [
+            15,
+            2,
+            34,
+            33,
+            32
+          ],
+          "top1_score": 0.5886989831924438,
+          "first_rank": 1,
+          "mrr": 1.0,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 1.0,
+          "qualified_hit5": 1.0,
+          "elapsed_ms": 2.41
+        },
+        {
+          "id": "Q33",
+          "category": "semantic_colloquial",
+          "kind": "product",
+          "query": "适合学生背负减压分格多的包",
+          "expected_ids": [
+            5
+          ],
+          "top5_ids": [
+            5,
+            17,
+            20,
+            13,
+            11
+          ],
+          "qualified_ids": [
+            5,
+            17,
+            20,
+            13,
+            11
+          ],
+          "top1_score": 0.5851224660873413,
+          "first_rank": 1,
+          "mrr": 1.0,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 1.0,
+          "qualified_hit5": 1.0,
+          "elapsed_ms": 2.68
+        },
+        {
+          "id": "Q34",
+          "category": "semantic_colloquial",
+          "kind": "product",
+          "query": "晚上看书学习用的USB充电护眼灯",
+          "expected_ids": [
+            19
+          ],
+          "top5_ids": [
+            19,
+            16,
+            3,
+            14,
+            15
+          ],
+          "qualified_ids": [
+            19
+          ],
+          "top1_score": 0.6409831643104553,
+          "first_rank": 1,
+          "mrr": 1.0,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 1.0,
+          "qualified_hit5": 1.0,
+          "elapsed_ms": 4.58
+        },
+        {
+          "id": "Q35",
+          "category": "semantic_colloquial",
+          "kind": "product",
+          "query": "声波震动配两支刷头一个月充一次电",
+          "expected_ids": [
+            18
+          ],
+          "top5_ids": [
+            18,
+            16,
+            10,
+            14,
+            3
+          ],
+          "qualified_ids": [
+            18,
+            16,
+            10,
+            14,
+            3
+          ],
+          "top1_score": 0.7066941261291504,
+          "first_rank": 1,
+          "mrr": 1.0,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 1.0,
+          "qualified_hit5": 1.0,
+          "elapsed_ms": 2.47
+        },
+        {
+          "id": "Q36",
+          "category": "semantic_colloquial",
+          "kind": "product",
+          "query": "纯棉多颜色水洗会稍微变小",
+          "expected_ids": [
+            2
+          ],
+          "top5_ids": [
+            2,
+            20,
+            1,
+            8,
+            15
+          ],
+          "qualified_ids": [
+            2,
+            20,
+            1,
+            8,
+            15
+          ],
+          "top1_score": 0.6611096858978271,
+          "first_rank": 1,
+          "mrr": 1.0,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 1.0,
+          "qualified_hit5": 1.0,
+          "elapsed_ms": 2.09
+        },
+        {
+          "id": "Q37",
+          "category": "multimodal_image",
+          "kind": "review",
+          "query": "黑色塑料杯盖侧面裂缝 瓦楞纸箱压痕褶皱",
+          "expected_ids": [
+            12
+          ],
+          "top5_ids": [
+            12,
+            46,
+            16,
+            38,
+            34
+          ],
+          "qualified_ids": [
+            12,
+            46,
+            16,
+            38,
+            34
+          ],
+          "top1_score": 0.7153354287147522,
+          "first_rank": 1,
+          "mrr": 1.0,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 1.0,
+          "qualified_hit5": 1.0,
+          "elapsed_ms": 2.2
+        },
+        {
+          "id": "Q38",
+          "category": "multimodal_image",
+          "kind": "review",
+          "query": "快递纸箱挤压破旧 瓶身水渍斑点",
+          "expected_ids": [
+            12
+          ],
+          "top5_ids": [
+            12,
+            46,
+            6,
+            23,
+            11
+          ],
+          "qualified_ids": [
+            12,
+            46,
+            6,
+            23,
+            11
+          ],
+          "top1_score": 0.6501960158348083,
+          "first_rank": 1,
+          "mrr": 1.0,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 1.0,
+          "qualified_hit5": 1.0,
+          "elapsed_ms": 2.12
+        },
+        {
+          "id": "Q39",
+          "category": "multimodal_image",
+          "kind": "review",
+          "query": "右侧蓝牙耳机外壳接缝裂开露出银色内部组件",
+          "expected_ids": [
+            46
+          ],
+          "top5_ids": [
+            46,
+            8,
+            12,
+            38,
+            36
+          ],
+          "qualified_ids": [
+            46,
+            8,
+            12,
+            38,
+            36
+          ],
+          "top1_score": 0.7037694454193115,
+          "first_rank": 1,
+          "mrr": 1.0,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 1.0,
+          "qualified_hit5": 1.0,
+          "elapsed_ms": 2.2
+        },
+        {
+          "id": "Q40",
+          "category": "multimodal_image",
+          "kind": "review",
+          "query": "椭圆充电盒打开 金色金属触点 耳机仓划痕",
+          "expected_ids": [
+            46
+          ],
+          "top5_ids": [
+            46,
+            40,
+            36,
+            34,
+            32
+          ],
+          "qualified_ids": [
+            46,
+            40,
+            36,
+            34,
+            32
+          ],
+          "top1_score": 0.6658108234405518,
+          "first_rank": 1,
+          "mrr": 1.0,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 1.0,
+          "qualified_hit5": 1.0,
+          "elapsed_ms": 5.38
+        },
+        {
+          "id": "Q41",
+          "category": "short_code_hard",
+          "kind": "product",
+          "query": "1.8",
+          "expected_ids": [
+            14
+          ],
+          "top5_ids": [
+            14,
+            10,
+            3,
+            16,
+            20
+          ],
+          "qualified_ids": [
+            14
+          ],
+          "top1_score": 0.44136178493499756,
+          "first_rank": 1,
+          "mrr": 1.0,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 1.0,
+          "qualified_hit5": 1.0,
+          "elapsed_ms": 2.7
+        },
+        {
+          "id": "Q42",
+          "category": "short_code_hard",
+          "kind": "product",
+          "query": "32cm",
+          "expected_ids": [
+            12
+          ],
+          "top5_ids": [
+            12,
+            7,
+            18,
+            16,
+            20
+          ],
+          "qualified_ids": [
+            12,
+            7,
+            18,
+            16
+          ],
+          "top1_score": 0.5162719488143921,
+          "first_rank": 1,
+          "mrr": 1.0,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 1.0,
+          "qualified_hit5": 1.0,
+          "elapsed_ms": 2.5
+        },
+        {
+          "id": "Q43",
+          "category": "short_code_hard",
+          "kind": "product",
+          "query": "10mm",
+          "expected_ids": [
+            11
+          ],
+          "top5_ids": [
+            11,
+            2,
+            9,
+            14,
+            10
+          ],
+          "qualified_ids": [
+            11,
+            2,
+            9
+          ],
+          "top1_score": 0.5090567469596863,
+          "first_rank": 1,
+          "mrr": 1.0,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 1.0,
+          "qualified_hit5": 1.0,
+          "elapsed_ms": 2.71
+        },
+        {
+          "id": "Q44",
+          "category": "short_code_hard",
+          "kind": "product",
+          "query": "SPF50",
+          "expected_ids": [
+            9
+          ],
+          "top5_ids": [
+            9,
+            4,
+            2,
+            11,
+            17
+          ],
+          "qualified_ids": [
+            9,
+            4
+          ],
+          "top1_score": 0.6267011165618896,
+          "first_rank": 1,
+          "mrr": 1.0,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 1.0,
+          "qualified_hit5": 1.0,
+          "elapsed_ms": 2.54
+        },
+        {
+          "id": "Q45",
+          "category": "short_code_hard",
+          "kind": "product",
+          "query": "2.4G",
+          "expected_ids": [
+            16
+          ],
+          "top5_ids": [
+            16,
+            7,
+            8,
+            15,
+            12
+          ],
+          "qualified_ids": [
+            16,
+            7,
+            8
+          ],
+          "top1_score": 0.5111883878707886,
+          "first_rank": 1,
+          "mrr": 1.0,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 1.0,
+          "qualified_hit5": 1.0,
+          "elapsed_ms": 4.86
+        },
+        {
+          "id": "Q46",
+          "category": "short_code_hard",
+          "kind": "product",
+          "query": "87 键",
+          "expected_ids": [
+            10
+          ],
+          "top5_ids": [
+            10,
+            14,
+            16,
+            17,
+            3
+          ],
+          "qualified_ids": [
+            10,
+            14,
+            16
+          ],
+          "top1_score": 0.6726409196853638,
+          "first_rank": 1,
+          "mrr": 1.0,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 1.0,
+          "qualified_hit5": 1.0,
+          "elapsed_ms": 3.23
+        },
+        {
+          "id": "Q47",
+          "category": "short_code_hard",
+          "kind": "product",
+          "query": "200 片",
+          "expected_ids": [
+            7
+          ],
+          "top5_ids": [
+            7,
+            8,
+            20,
+            11,
+            18
+          ],
+          "qualified_ids": [
+            7,
+            8,
+            20,
+            11
+          ],
+          "top1_score": 0.544719398021698,
+          "first_rank": 1,
+          "mrr": 1.0,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 1.0,
+          "qualified_hit5": 1.0,
+          "elapsed_ms": 2.83
+        },
+        {
+          "id": "Q48",
+          "category": "short_code_hard",
+          "kind": "product",
+          "query": "2L",
+          "expected_ids": [
+            8
+          ],
+          "top5_ids": [
+            8,
+            16,
+            18,
+            7,
+            12
+          ],
+          "qualified_ids": [
+            8,
+            16,
+            18,
+            7,
+            12
+          ],
+          "top1_score": 0.5500231981277466,
+          "first_rank": 1,
+          "mrr": 1.0,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 1.0,
+          "qualified_hit5": 1.0,
+          "elapsed_ms": 2.53
+        },
+        {
+          "id": "Q49",
+          "category": "short_code_hard",
+          "kind": "product",
+          "query": "热插拔",
+          "expected_ids": [
+            10
+          ],
+          "top5_ids": [
+            10,
+            14,
+            4,
+            15,
+            13
+          ],
+          "qualified_ids": [
+            10,
+            14,
+            4,
+            15,
+            13
+          ],
+          "top1_score": 0.5149808526039124,
+          "first_rank": 1,
+          "mrr": 1.0,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 1.0,
+          "qualified_hit5": 1.0,
+          "elapsed_ms": 2.8
+        },
+        {
+          "id": "Q50",
+          "category": "short_code_hard",
+          "kind": "review",
+          "query": "XL",
+          "expected_ids": [
+            30
+          ],
+          "top5_ids": [
+            30,
+            19,
+            6,
+            24,
+            20
+          ],
+          "qualified_ids": [
+            30
+          ],
+          "top1_score": 0.5566654801368713,
+          "first_rank": 1,
+          "mrr": 1.0,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 1.0,
+          "qualified_hit5": 1.0,
+          "elapsed_ms": 5.18
+        },
+        {
+          "id": "Q51",
+          "category": "short_code_hard",
+          "kind": "review",
+          "query": "返修货",
+          "expected_ids": [
+            16
+          ],
+          "top5_ids": [
+            16,
+            23,
+            34,
+            6,
+            20
+          ],
+          "qualified_ids": [
+            16,
+            23,
+            34,
+            6,
+            20
+          ],
+          "top1_score": 0.6213143467903137,
+          "first_rank": 1,
+          "mrr": 1.0,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 1.0,
+          "qualified_hit5": 1.0,
+          "elapsed_ms": 4.14
+        },
+        {
+          "id": "Q52",
+          "category": "short_code_hard",
+          "kind": "review",
+          "query": "毛刺",
+          "expected_ids": [
+            27
+          ],
+          "top5_ids": [
+            27,
+            16,
+            31,
+            14,
+            35
+          ],
+          "qualified_ids": [
+            27,
+            16
+          ],
+          "top1_score": 0.4965159296989441,
+          "first_rank": 1,
+          "mrr": 1.0,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 1.0,
+          "qualified_hit5": 1.0,
+          "elapsed_ms": 2.81
+        },
+        {
+          "id": "Q53",
+          "category": "short_code_hard",
+          "kind": "review",
+          "query": "闷痘",
+          "expected_ids": [
+            21
+          ],
+          "top5_ids": [
+            21,
+            26,
+            25,
+            32,
+            33
+          ],
+          "qualified_ids": [
+            21,
+            26,
+            25,
+            32,
+            33
+          ],
+          "top1_score": 0.5513899922370911,
+          "first_rank": 1,
+          "mrr": 1.0,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 1.0,
+          "qualified_hit5": 1.0,
+          "elapsed_ms": 2.56
+        },
+        {
+          "id": "Q54",
+          "category": "short_code_hard",
+          "kind": "review",
+          "query": "水渍斑点",
+          "expected_ids": [
+            12
+          ],
+          "top5_ids": [
+            11,
+            21,
+            22,
+            19,
+            26
+          ],
+          "qualified_ids": [
+            11,
+            21,
+            22
+          ],
+          "top1_score": 0.3902832269668579,
+          "first_rank": null,
+          "mrr": 0.0,
+          "hit1": 0.0,
+          "hit3": 0.0,
+          "hit5": 0.0,
+          "qualified_hit3": 0.0,
+          "qualified_hit5": 0.0,
+          "elapsed_ms": 2.34
+        },
+        {
+          "id": "Q55",
+          "category": "short_code_hard",
+          "kind": "review",
+          "query": "金属充电触点",
+          "expected_ids": [
+            46
+          ],
+          "top5_ids": [
+            40,
+            32,
+            46,
+            36,
+            31
+          ],
+          "qualified_ids": [
+            40,
+            32,
+            46,
+            36,
+            31
+          ],
+          "top1_score": 0.5507696866989136,
+          "first_rank": 3,
+          "mrr": 0.3333,
+          "hit1": 0.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 1.0,
+          "qualified_hit5": 1.0,
+          "elapsed_ms": 4.39
+        },
+        {
+          "id": "Q56",
+          "category": "multi_target_hard",
+          "kind": "product",
+          "query": "可拆洗",
+          "expected_ids": [
+            4,
+            15
+          ],
+          "top5_ids": [
+            15,
+            4,
+            2,
+            8,
+            20
+          ],
+          "qualified_ids": [
+            15,
+            4,
+            2,
+            8,
+            20
+          ],
+          "top1_score": 0.5733236074447632,
+          "first_rank": 1,
+          "mrr": 1.0,
+          "hit1": 0.5,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 1.0,
+          "qualified_hit5": 1.0,
+          "elapsed_ms": 2.72
+        },
+        {
+          "id": "Q57",
+          "category": "multi_target_hard",
+          "kind": "product",
+          "query": "偏大 偏小 尺码",
+          "expected_ids": [
+            1,
+            20
+          ],
+          "top5_ids": [
+            20,
+            1,
+            2,
+            13,
+            7
+          ],
+          "qualified_ids": [
+            20,
+            1,
+            2,
+            13,
+            7
+          ],
+          "top1_score": 0.5173339247703552,
+          "first_rank": 1,
+          "mrr": 1.0,
+          "hit1": 0.5,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 1.0,
+          "qualified_hit5": 1.0,
+          "elapsed_ms": 2.17
+        },
+        {
+          "id": "Q58",
+          "category": "multi_target_hard",
+          "kind": "review",
+          "query": "包装破损 压痕",
+          "expected_ids": [
+            12,
+            46
+          ],
+          "top5_ids": [
+            12,
+            46,
+            34,
+            16,
+            14
+          ],
+          "qualified_ids": [
+            12,
+            46,
+            34,
+            16,
+            14
+          ],
+          "top1_score": 0.613296389579773,
+          "first_rank": 1,
+          "mrr": 1.0,
+          "hit1": 0.5,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 1.0,
+          "qualified_hit5": 1.0,
+          "elapsed_ms": 2.19
+        },
+        {
+          "id": "Q59",
+          "category": "multi_target_hard",
+          "kind": "review",
+          "query": "尺码不准 偏大 标错",
+          "expected_ids": [
+            2,
+            30
+          ],
+          "top5_ids": [
+            30,
+            2,
+            26,
+            6,
+            34
+          ],
+          "qualified_ids": [
+            30,
+            2,
+            26,
+            6,
+            34
+          ],
+          "top1_score": 0.6612062454223633,
+          "first_rank": 1,
+          "mrr": 1.0,
+          "hit1": 0.5,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 1.0,
+          "qualified_hit5": 1.0,
+          "elapsed_ms": 2.13
+        },
+        {
+          "id": "Q60",
+          "category": "multi_target_hard",
+          "kind": "review",
+          "query": "异味 刺鼻 味道大",
+          "expected_ids": [
+            26,
+            34
+          ],
+          "top5_ids": [
+            34,
+            26,
+            19,
+            27,
+            28
+          ],
+          "qualified_ids": [
+            34,
+            26,
+            19,
+            27,
+            28
+          ],
+          "top1_score": 0.5154839754104614,
+          "first_rank": 1,
+          "mrr": 1.0,
+          "hit1": 0.5,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 1.0,
+          "qualified_hit5": 1.0,
+          "elapsed_ms": 2.13
+        }
+      ]
+    },
+    "bm25": {
+      "mode": "bm25",
+      "overall": {
+        "count": 60,
+        "recall_at_1": 95.83,
+        "recall_at_3": 100.0,
+        "recall_at_5": 100.0,
+        "qualified_recall_at_3": 73.33,
+        "qualified_recall_at_5": 73.33,
+        "mrr_at_5": 1.0
+      },
+      "by_category": {
+        "spec_exact": {
+          "count": 10,
+          "recall_at_1": 100.0,
+          "recall_at_3": 100.0,
+          "recall_at_5": 100.0,
+          "qualified_recall_at_3": 100.0,
+          "qualified_recall_at_5": 100.0,
+          "mrr_at_5": 1.0
+        },
+        "defect_keyword": {
+          "count": 12,
+          "recall_at_1": 100.0,
+          "recall_at_3": 100.0,
+          "recall_at_5": 100.0,
+          "qualified_recall_at_3": 100.0,
+          "qualified_recall_at_5": 100.0,
+          "mrr_at_5": 1.0
+        },
+        "semantic_colloquial": {
+          "count": 14,
+          "recall_at_1": 100.0,
+          "recall_at_3": 100.0,
+          "recall_at_5": 100.0,
+          "qualified_recall_at_3": 0.0,
+          "qualified_recall_at_5": 0.0,
+          "mrr_at_5": 1.0
+        },
+        "multimodal_image": {
+          "count": 4,
+          "recall_at_1": 100.0,
+          "recall_at_3": 100.0,
+          "recall_at_5": 100.0,
+          "qualified_recall_at_3": 100.0,
+          "qualified_recall_at_5": 100.0,
+          "mrr_at_5": 1.0
+        },
+        "short_code_hard": {
+          "count": 15,
+          "recall_at_1": 100.0,
+          "recall_at_3": 100.0,
+          "recall_at_5": 100.0,
+          "qualified_recall_at_3": 100.0,
+          "qualified_recall_at_5": 100.0,
+          "mrr_at_5": 1.0
+        },
+        "multi_target_hard": {
+          "count": 5,
+          "recall_at_1": 50.0,
+          "recall_at_3": 100.0,
+          "recall_at_5": 100.0,
+          "qualified_recall_at_3": 60.0,
+          "qualified_recall_at_5": 60.0,
+          "mrr_at_5": 1.0
+        }
+      },
+      "latency_ms": {
+        "mean": 0.57,
+        "p50": 0.43,
+        "p95": 1.33
+      },
+      "details": [
+        {
+          "id": "Q01",
+          "category": "spec_exact",
+          "kind": "product",
+          "query": "500ml 不锈钢保温杯",
+          "expected_ids": [
+            4
+          ],
+          "top5_ids": [
+            4,
+            12,
+            6
+          ],
+          "qualified_ids": [
+            4
+          ],
+          "top1_score": 0.85,
+          "first_rank": 1,
+          "mrr": 1.0,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 1.0,
+          "qualified_hit5": 1.0,
+          "elapsed_ms": 0.41
+        },
+        {
+          "id": "Q02",
+          "category": "spec_exact",
+          "kind": "product",
+          "query": "SPF50 防水防汗 油皮",
+          "expected_ids": [
+            9
+          ],
+          "top5_ids": [
+            9,
+            11,
+            2
+          ],
+          "qualified_ids": [
+            9
+          ],
+          "top1_score": 0.85,
+          "first_rank": 1,
+          "mrr": 1.0,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 1.0,
+          "qualified_hit5": 1.0,
+          "elapsed_ms": 0.36
+        },
+        {
+          "id": "Q03",
+          "category": "spec_exact",
+          "kind": "product",
+          "query": "87键 热插拔 青轴",
+          "expected_ids": [
+            10
+          ],
+          "top5_ids": [
+            10,
+            14,
+            16
+          ],
+          "qualified_ids": [
+            10
+          ],
+          "top1_score": 0.85,
+          "first_rank": 1,
+          "mrr": 1.0,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 1.0,
+          "qualified_hit5": 1.0,
+          "elapsed_ms": 0.33
+        },
+        {
+          "id": "Q04",
+          "category": "spec_exact",
+          "kind": "product",
+          "query": "2.4G 续航12个月 静音按键",
+          "expected_ids": [
+            16
+          ],
+          "top5_ids": [
+            16,
+            3,
+            18,
+            10
+          ],
+          "qualified_ids": [
+            16
+          ],
+          "top1_score": 0.85,
+          "first_rank": 1,
+          "mrr": 1.0,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 1.0,
+          "qualified_hit5": 1.0,
+          "elapsed_ms": 0.35
+        },
+        {
+          "id": "Q05",
+          "category": "spec_exact",
+          "kind": "product",
+          "query": "32cm 无涂层 电磁炉燃气灶",
+          "expected_ids": [
+            12
+          ],
+          "top5_ids": [
+            12,
+            16,
+            17,
+            18,
+            15
+          ],
+          "qualified_ids": [
+            12
+          ],
+          "top1_score": 0.7875,
+          "first_rank": 1,
+          "mrr": 1.0,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 1.0,
+          "qualified_hit5": 1.0,
+          "elapsed_ms": 0.38
+        },
+        {
+          "id": "Q06",
+          "category": "spec_exact",
+          "kind": "product",
+          "query": "10mm 加厚 收纳绑带",
+          "expected_ids": [
+            11
+          ],
+          "top5_ids": [
+            11,
+            5,
+            20,
+            14,
+            13
+          ],
+          "qualified_ids": [
+            11
+          ],
+          "top1_score": 0.85,
+          "first_rank": 1,
+          "mrr": 1.0,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 1.0,
+          "qualified_hit5": 1.0,
+          "elapsed_ms": 2.09
+        },
+        {
+          "id": "Q07",
+          "category": "spec_exact",
+          "kind": "product",
+          "query": "6位插孔 独立开关 1.8米",
+          "expected_ids": [
+            14
+          ],
+          "top5_ids": [
+            14,
+            4,
+            3,
+            10,
+            6
+          ],
+          "qualified_ids": [
+            14
+          ],
+          "top1_score": 0.85,
+          "first_rank": 1,
+          "mrr": 1.0,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 1.0,
+          "qualified_hit5": 1.0,
+          "elapsed_ms": 1.22
+        },
+        {
+          "id": "Q08",
+          "category": "spec_exact",
+          "kind": "product",
+          "query": "2L 低泡易漂 浓缩机洗",
+          "expected_ids": [
+            8
+          ],
+          "top5_ids": [
+            8,
+            2,
+            3,
+            10,
+            15
+          ],
+          "qualified_ids": [
+            8
+          ],
+          "top1_score": 0.7785,
+          "first_rank": 1,
+          "mrr": 1.0,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 1.0,
+          "qualified_hit5": 1.0,
+          "elapsed_ms": 0.84
+        },
+        {
+          "id": "Q09",
+          "category": "spec_exact",
+          "kind": "product",
+          "query": "200片 3岁以上 益智",
+          "expected_ids": [
+            7
+          ],
+          "top5_ids": [
+            7
+          ],
+          "qualified_ids": [
+            7
+          ],
+          "top1_score": 0.85,
+          "first_rank": 1,
+          "mrr": 1.0,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 1.0,
+          "qualified_hit5": 1.0,
+          "elapsed_ms": 0.58
+        },
+        {
+          "id": "Q10",
+          "category": "spec_exact",
+          "kind": "product",
+          "query": "90% 白鸭绒 尺码偏小",
+          "expected_ids": [
+            20
+          ],
+          "top5_ids": [
+            20,
+            1,
+            3,
+            19,
+            16
+          ],
+          "qualified_ids": [
+            20
+          ],
+          "top1_score": 0.85,
+          "first_rank": 1,
+          "mrr": 1.0,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 1.0,
+          "qualified_hit5": 1.0,
+          "elapsed_ms": 0.53
+        },
+        {
+          "id": "Q11",
+          "category": "defect_keyword",
+          "kind": "review",
+          "query": "鞋底开胶 质量差",
+          "expected_ids": [
+            3
+          ],
+          "top5_ids": [
+            3,
+            14,
+            45,
+            1,
+            4
+          ],
+          "qualified_ids": [
+            3
+          ],
+          "top1_score": 0.75,
+          "first_rank": 1,
+          "mrr": 1.0,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 1.0,
+          "qualified_hit5": 1.0,
+          "elapsed_ms": 0.55
+        },
+        {
+          "id": "Q12",
+          "category": "defect_keyword",
+          "kind": "review",
+          "query": "鞋帮磨脚",
+          "expected_ids": [
+            45
+          ],
+          "top5_ids": [
+            45,
+            1,
+            4,
+            3,
+            2
+          ],
+          "qualified_ids": [
+            45
+          ],
+          "top1_score": 0.85,
+          "first_rank": 1,
+          "mrr": 1.0,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 1.0,
+          "qualified_hit5": 1.0,
+          "elapsed_ms": 0.45
+        },
+        {
+          "id": "Q13",
+          "category": "defect_keyword",
+          "kind": "review",
+          "query": "洗一次缩水严重短了一截",
+          "expected_ids": [
+            6
+          ],
+          "top5_ids": [
+            6,
+            5,
+            46,
+            8,
+            12
+          ],
+          "qualified_ids": [
+            6
+          ],
+          "top1_score": 0.7389,
+          "first_rank": 1,
+          "mrr": 1.0,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 1.0,
+          "qualified_hit5": 1.0,
+          "elapsed_ms": 0.56
+        },
+        {
+          "id": "Q14",
+          "category": "defect_keyword",
+          "kind": "review",
+          "query": "右耳没声音 次品",
+          "expected_ids": [
+            8
+          ],
+          "top5_ids": [
+            8,
+            10,
+            9,
+            46,
+            22
+          ],
+          "qualified_ids": [
+            8
+          ],
+          "top1_score": 0.75,
+          "first_rank": 1,
+          "mrr": 1.0,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 1.0,
+          "qualified_hit5": 1.0,
+          "elapsed_ms": 0.47
+        },
+        {
+          "id": "Q15",
+          "category": "defect_keyword",
+          "kind": "review",
+          "query": "拉链容易卡住",
+          "expected_ids": [
+            14
+          ],
+          "top5_ids": [
+            14,
+            37,
+            36,
+            12
+          ],
+          "qualified_ids": [
+            14
+          ],
+          "top1_score": 0.75,
+          "first_rank": 1,
+          "mrr": 1.0,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 1.0,
+          "qualified_hit5": 1.0,
+          "elapsed_ms": 0.37
+        },
+        {
+          "id": "Q16",
+          "category": "defect_keyword",
+          "kind": "review",
+          "query": "刀刃有缺口 返修货",
+          "expected_ids": [
+            16
+          ],
+          "top5_ids": [
+            16,
+            15,
+            23,
+            12,
+            46
+          ],
+          "qualified_ids": [
+            16
+          ],
+          "top1_score": 0.85,
+          "first_rank": 1,
+          "mrr": 1.0,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 1.0,
+          "qualified_hit5": 1.0,
+          "elapsed_ms": 0.39
+        },
+        {
+          "id": "Q17",
+          "category": "defect_keyword",
+          "kind": "review",
+          "query": "少了零件 补发很慢",
+          "expected_ids": [
+            18
+          ],
+          "top5_ids": [
+            18,
+            33,
+            36,
+            34,
+            46
+          ],
+          "qualified_ids": [
+            18
+          ],
+          "top1_score": 0.7667,
+          "first_rank": 1,
+          "mrr": 1.0,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 1.0,
+          "qualified_hit5": 1.0,
+          "elapsed_ms": 0.38
+        },
+        {
+          "id": "Q18",
+          "category": "defect_keyword",
+          "kind": "review",
+          "query": "手柄焊接毛刺割手",
+          "expected_ids": [
+            27
+          ],
+          "top5_ids": [
+            27,
+            34,
+            40,
+            12,
+            46
+          ],
+          "qualified_ids": [
+            27
+          ],
+          "top1_score": 0.7071,
+          "first_rank": 1,
+          "mrr": 1.0,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 1.0,
+          "qualified_hit5": 1.0,
+          "elapsed_ms": 0.38
+        },
+        {
+          "id": "Q19",
+          "category": "defect_keyword",
+          "kind": "review",
+          "query": "XL 穿起来像 M 尺码标错",
+          "expected_ids": [
+            30
+          ],
+          "top5_ids": [
+            30,
+            32,
+            2,
+            19,
+            3
+          ],
+          "qualified_ids": [
+            30
+          ],
+          "top1_score": 0.85,
+          "first_rank": 1,
+          "mrr": 1.0,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 1.0,
+          "qualified_hit5": 1.0,
+          "elapsed_ms": 0.41
+        },
+        {
+          "id": "Q20",
+          "category": "defect_keyword",
+          "kind": "review",
+          "query": "开关按下去弹不起来",
+          "expected_ids": [
+            32
+          ],
+          "top5_ids": [
+            32,
+            30,
+            34,
+            33,
+            42
+          ],
+          "qualified_ids": [
+            32
+          ],
+          "top1_score": 0.85,
+          "first_rank": 1,
+          "mrr": 1.0,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 1.0,
+          "qualified_hit5": 1.0,
+          "elapsed_ms": 0.4
+        },
+        {
+          "id": "Q21",
+          "category": "defect_keyword",
+          "kind": "review",
+          "query": "肩带缝线开了",
+          "expected_ids": [
+            38
+          ],
+          "top5_ids": [
+            38,
+            37,
+            31,
+            11,
+            36
+          ],
+          "qualified_ids": [
+            38
+          ],
+          "top1_score": 0.85,
+          "first_rank": 1,
+          "mrr": 1.0,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 1.0,
+          "qualified_hit5": 1.0,
+          "elapsed_ms": 0.37
+        },
+        {
+          "id": "Q22",
+          "category": "defect_keyword",
+          "kind": "review",
+          "query": "充绒不均匀 一边厚一边薄",
+          "expected_ids": [
+            44
+          ],
+          "top5_ids": [
+            44,
+            28,
+            43,
+            40,
+            25
+          ],
+          "qualified_ids": [
+            44
+          ],
+          "top1_score": 0.85,
+          "first_rank": 1,
+          "mrr": 1.0,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 1.0,
+          "qualified_hit5": 1.0,
+          "elapsed_ms": 0.42
+        },
+        {
+          "id": "Q23",
+          "category": "semantic_colloquial",
+          "kind": "review",
+          "query": "走久了脚底痛不够柔软",
+          "expected_ids": [
+            4
+          ],
+          "top5_ids": [
+            4,
+            17,
+            3,
+            1,
+            5
+          ],
+          "qualified_ids": [],
+          "top1_score": 0.1067,
+          "first_rank": 1,
+          "mrr": 1.0,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 0.0,
+          "qualified_hit5": 0.0,
+          "elapsed_ms": 0.4
+        },
+        {
+          "id": "Q24",
+          "category": "semantic_colloquial",
+          "kind": "review",
+          "query": "穿着太宽松客服让垫鞋垫",
+          "expected_ids": [
+            2
+          ],
+          "top5_ids": [
+            2,
+            4,
+            18,
+            3,
+            25
+          ],
+          "qualified_ids": [],
+          "top1_score": 0.128,
+          "first_rank": 1,
+          "mrr": 1.0,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 0.0,
+          "qualified_hit5": 0.0,
+          "elapsed_ms": 0.42
+        },
+        {
+          "id": "Q25",
+          "category": "semantic_colloquial",
+          "kind": "review",
+          "query": "坐地铁太吵隔音不行",
+          "expected_ids": [
+            9
+          ],
+          "top5_ids": [
+            9,
+            15,
+            3,
+            8,
+            10
+          ],
+          "qualified_ids": [],
+          "top1_score": 0.04,
+          "first_rank": 1,
+          "mrr": 1.0,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 0.0,
+          "qualified_hit5": 0.0,
+          "elapsed_ms": 0.37
+        },
+        {
+          "id": "Q26",
+          "category": "semantic_colloquial",
+          "kind": "review",
+          "query": "底座充不进电接触有问题",
+          "expected_ids": [
+            40
+          ],
+          "top5_ids": [
+            40,
+            46,
+            27,
+            3,
+            31
+          ],
+          "qualified_ids": [],
+          "top1_score": 0.128,
+          "first_rank": 1,
+          "mrr": 1.0,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 0.0,
+          "qualified_hit5": 0.0,
+          "elapsed_ms": 0.4
+        },
+        {
+          "id": "Q27",
+          "category": "semantic_colloquial",
+          "kind": "review",
+          "query": "打开有刺鼻臭味怀疑不达标",
+          "expected_ids": [
+            34
+          ],
+          "top5_ids": [
+            34,
+            8,
+            46,
+            24,
+            27
+          ],
+          "qualified_ids": [],
+          "top1_score": 0.1164,
+          "first_rank": 1,
+          "mrr": 1.0,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 0.0,
+          "qualified_hit5": 0.0,
+          "elapsed_ms": 0.41
+        },
+        {
+          "id": "Q28",
+          "category": "semantic_colloquial",
+          "kind": "review",
+          "query": "涂在脸上长闭口闷痘不适合油肌",
+          "expected_ids": [
+            21
+          ],
+          "top5_ids": [
+            21,
+            39,
+            35,
+            22,
+            16
+          ],
+          "qualified_ids": [],
+          "top1_score": 0.0246,
+          "first_rank": 1,
+          "mrr": 1.0,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 0.0,
+          "qualified_hit5": 0.0,
+          "elapsed_ms": 0.41
+        },
+        {
+          "id": "Q29",
+          "category": "semantic_colloquial",
+          "kind": "review",
+          "query": "按键坏了失灵正在退货",
+          "expected_ids": [
+            23
+          ],
+          "top5_ids": [
+            23,
+            16,
+            24,
+            32,
+            42
+          ],
+          "qualified_ids": [],
+          "top1_score": 0.0711,
+          "first_rank": 1,
+          "mrr": 1.0,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 0.0,
+          "qualified_hit5": 0.0,
+          "elapsed_ms": 0.36
+        },
+        {
+          "id": "Q30",
+          "category": "semantic_colloquial",
+          "kind": "review",
+          "query": "偶尔会卡顿换了新电池正常了",
+          "expected_ids": [
+            36
+          ],
+          "top5_ids": [
+            36,
+            40,
+            14,
+            42,
+            39
+          ],
+          "qualified_ids": [],
+          "top1_score": 0.0533,
+          "first_rank": 1,
+          "mrr": 1.0,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 0.0,
+          "qualified_hit5": 0.0,
+          "elapsed_ms": 0.38
+        },
+        {
+          "id": "Q31",
+          "category": "semantic_colloquial",
+          "kind": "review",
+          "query": "按键太松轻轻碰到就乱跳档位",
+          "expected_ids": [
+            42
+          ],
+          "top5_ids": [
+            42,
+            2,
+            32,
+            3,
+            23
+          ],
+          "qualified_ids": [],
+          "top1_score": 0.0291,
+          "first_rank": 1,
+          "mrr": 1.0,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 0.0,
+          "qualified_hit5": 0.0,
+          "elapsed_ms": 0.44
+        },
+        {
+          "id": "Q32",
+          "category": "semantic_colloquial",
+          "kind": "review",
+          "query": "收纳支架廉价感太重",
+          "expected_ids": [
+            15
+          ],
+          "top5_ids": [
+            15,
+            7,
+            3,
+            6,
+            16
+          ],
+          "qualified_ids": [],
+          "top1_score": 0.08,
+          "first_rank": 1,
+          "mrr": 1.0,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 0.0,
+          "qualified_hit5": 0.0,
+          "elapsed_ms": 0.37
+        },
+        {
+          "id": "Q33",
+          "category": "semantic_colloquial",
+          "kind": "product",
+          "query": "适合学生背负减压分格多的包",
+          "expected_ids": [
+            5
+          ],
+          "top5_ids": [
+            5,
+            8,
+            9,
+            12,
+            7
+          ],
+          "qualified_ids": [],
+          "top1_score": 0.0267,
+          "first_rank": 1,
+          "mrr": 1.0,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 0.0,
+          "qualified_hit5": 0.0,
+          "elapsed_ms": 0.38
+        },
+        {
+          "id": "Q34",
+          "category": "semantic_colloquial",
+          "kind": "product",
+          "query": "晚上看书学习用的USB充电护眼灯",
+          "expected_ids": [
+            19
+          ],
+          "top5_ids": [
+            19,
+            5,
+            18,
+            8,
+            7
+          ],
+          "qualified_ids": [],
+          "top1_score": 0.0582,
+          "first_rank": 1,
+          "mrr": 1.0,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 0.0,
+          "qualified_hit5": 0.0,
+          "elapsed_ms": 0.41
+        },
+        {
+          "id": "Q35",
+          "category": "semantic_colloquial",
+          "kind": "product",
+          "query": "声波震动配两支刷头一个月充一次电",
+          "expected_ids": [
+            18
+          ],
+          "top5_ids": [
+            18,
+            16,
+            15,
+            3,
+            10
+          ],
+          "qualified_ids": [],
+          "top1_score": 0.0686,
+          "first_rank": 1,
+          "mrr": 1.0,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 0.0,
+          "qualified_hit5": 0.0,
+          "elapsed_ms": 0.41
+        },
+        {
+          "id": "Q36",
+          "category": "semantic_colloquial",
+          "kind": "product",
+          "query": "纯棉多颜色水洗会稍微变小",
+          "expected_ids": [
+            2
+          ],
+          "top5_ids": [
+            2,
+            15,
+            4,
+            8,
+            20
+          ],
+          "qualified_ids": [],
+          "top1_score": 0.0291,
+          "first_rank": 1,
+          "mrr": 1.0,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 0.0,
+          "qualified_hit5": 0.0,
+          "elapsed_ms": 0.38
+        },
+        {
+          "id": "Q37",
+          "category": "multimodal_image",
+          "kind": "review",
+          "query": "黑色塑料杯盖侧面裂缝 瓦楞纸箱压痕褶皱",
+          "expected_ids": [
+            12
+          ],
+          "top5_ids": [
+            12,
+            46,
+            15,
+            5,
+            22
+          ],
+          "qualified_ids": [
+            12
+          ],
+          "top1_score": 0.725,
+          "first_rank": 1,
+          "mrr": 1.0,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 1.0,
+          "qualified_hit5": 1.0,
+          "elapsed_ms": 0.76
+        },
+        {
+          "id": "Q38",
+          "category": "multimodal_image",
+          "kind": "review",
+          "query": "快递纸箱挤压破旧 瓶身水渍斑点",
+          "expected_ids": [
+            12
+          ],
+          "top5_ids": [
+            12,
+            29,
+            26,
+            46,
+            11
+          ],
+          "qualified_ids": [
+            12
+          ],
+          "top1_score": 0.6417,
+          "first_rank": 1,
+          "mrr": 1.0,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 1.0,
+          "qualified_hit5": 1.0,
+          "elapsed_ms": 1.7
+        },
+        {
+          "id": "Q39",
+          "category": "multimodal_image",
+          "kind": "review",
+          "query": "右侧蓝牙耳机外壳接缝裂开露出银色内部组件",
+          "expected_ids": [
+            46
+          ],
+          "top5_ids": [
+            46,
+            8,
+            10,
+            9,
+            12
+          ],
+          "qualified_ids": [
+            46
+          ],
+          "top1_score": 0.6658,
+          "first_rank": 1,
+          "mrr": 1.0,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 1.0,
+          "qualified_hit5": 1.0,
+          "elapsed_ms": 1.97
+        },
+        {
+          "id": "Q40",
+          "category": "multimodal_image",
+          "kind": "review",
+          "query": "椭圆充电盒打开 金色金属触点 耳机仓划痕",
+          "expected_ids": [
+            46
+          ],
+          "top5_ids": [
+            46,
+            40,
+            8,
+            10,
+            9
+          ],
+          "qualified_ids": [
+            46
+          ],
+          "top1_score": 0.7167,
+          "first_rank": 1,
+          "mrr": 1.0,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 1.0,
+          "qualified_hit5": 1.0,
+          "elapsed_ms": 1.31
+        },
+        {
+          "id": "Q41",
+          "category": "short_code_hard",
+          "kind": "product",
+          "query": "1.8",
+          "expected_ids": [
+            14
+          ],
+          "top5_ids": [
+            14
+          ],
+          "qualified_ids": [
+            14
+          ],
+          "top1_score": 0.85,
+          "first_rank": 1,
+          "mrr": 1.0,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 1.0,
+          "qualified_hit5": 1.0,
+          "elapsed_ms": 0.9
+        },
+        {
+          "id": "Q42",
+          "category": "short_code_hard",
+          "kind": "product",
+          "query": "32cm",
+          "expected_ids": [
+            12
+          ],
+          "top5_ids": [
+            12
+          ],
+          "qualified_ids": [
+            12
+          ],
+          "top1_score": 0.85,
+          "first_rank": 1,
+          "mrr": 1.0,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 1.0,
+          "qualified_hit5": 1.0,
+          "elapsed_ms": 0.73
+        },
+        {
+          "id": "Q43",
+          "category": "short_code_hard",
+          "kind": "product",
+          "query": "10mm",
+          "expected_ids": [
+            11
+          ],
+          "top5_ids": [
+            11
+          ],
+          "qualified_ids": [
+            11
+          ],
+          "top1_score": 0.85,
+          "first_rank": 1,
+          "mrr": 1.0,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 1.0,
+          "qualified_hit5": 1.0,
+          "elapsed_ms": 0.78
+        },
+        {
+          "id": "Q44",
+          "category": "short_code_hard",
+          "kind": "product",
+          "query": "SPF50",
+          "expected_ids": [
+            9
+          ],
+          "top5_ids": [
+            9
+          ],
+          "qualified_ids": [
+            9
+          ],
+          "top1_score": 0.85,
+          "first_rank": 1,
+          "mrr": 1.0,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 1.0,
+          "qualified_hit5": 1.0,
+          "elapsed_ms": 0.52
+        },
+        {
+          "id": "Q45",
+          "category": "short_code_hard",
+          "kind": "product",
+          "query": "2.4G",
+          "expected_ids": [
+            16
+          ],
+          "top5_ids": [
+            16
+          ],
+          "qualified_ids": [
+            16
+          ],
+          "top1_score": 0.85,
+          "first_rank": 1,
+          "mrr": 1.0,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 1.0,
+          "qualified_hit5": 1.0,
+          "elapsed_ms": 0.47
+        },
+        {
+          "id": "Q46",
+          "category": "short_code_hard",
+          "kind": "product",
+          "query": "87 键",
+          "expected_ids": [
+            10
+          ],
+          "top5_ids": [
+            10,
+            16
+          ],
+          "qualified_ids": [
+            10
+          ],
+          "top1_score": 0.85,
+          "first_rank": 1,
+          "mrr": 1.0,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 1.0,
+          "qualified_hit5": 1.0,
+          "elapsed_ms": 0.64
+        },
+        {
+          "id": "Q47",
+          "category": "short_code_hard",
+          "kind": "product",
+          "query": "200 片",
+          "expected_ids": [
+            7
+          ],
+          "top5_ids": [
+            7
+          ],
+          "qualified_ids": [
+            7
+          ],
+          "top1_score": 0.85,
+          "first_rank": 1,
+          "mrr": 1.0,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 1.0,
+          "qualified_hit5": 1.0,
+          "elapsed_ms": 0.45
+        },
+        {
+          "id": "Q48",
+          "category": "short_code_hard",
+          "kind": "product",
+          "query": "2L",
+          "expected_ids": [
+            8
+          ],
+          "top5_ids": [
+            8
+          ],
+          "qualified_ids": [
+            8
+          ],
+          "top1_score": 0.85,
+          "first_rank": 1,
+          "mrr": 1.0,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 1.0,
+          "qualified_hit5": 1.0,
+          "elapsed_ms": 0.42
+        },
+        {
+          "id": "Q49",
+          "category": "short_code_hard",
+          "kind": "product",
+          "query": "热插拔",
+          "expected_ids": [
+            10
+          ],
+          "top5_ids": [
+            10,
+            14
+          ],
+          "qualified_ids": [
+            10
+          ],
+          "top1_score": 0.85,
+          "first_rank": 1,
+          "mrr": 1.0,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 1.0,
+          "qualified_hit5": 1.0,
+          "elapsed_ms": 0.47
+        },
+        {
+          "id": "Q50",
+          "category": "short_code_hard",
+          "kind": "review",
+          "query": "XL",
+          "expected_ids": [
+            30
+          ],
+          "top5_ids": [
+            30
+          ],
+          "qualified_ids": [
+            30
+          ],
+          "top1_score": 0.85,
+          "first_rank": 1,
+          "mrr": 1.0,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 1.0,
+          "qualified_hit5": 1.0,
+          "elapsed_ms": 0.42
+        },
+        {
+          "id": "Q51",
+          "category": "short_code_hard",
+          "kind": "review",
+          "query": "返修货",
+          "expected_ids": [
+            16
+          ],
+          "top5_ids": [
+            16,
+            23
+          ],
+          "qualified_ids": [
+            16
+          ],
+          "top1_score": 0.85,
+          "first_rank": 1,
+          "mrr": 1.0,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 1.0,
+          "qualified_hit5": 1.0,
+          "elapsed_ms": 0.4
+        },
+        {
+          "id": "Q52",
+          "category": "short_code_hard",
+          "kind": "review",
+          "query": "毛刺",
+          "expected_ids": [
+            27
+          ],
+          "top5_ids": [
+            27,
+            34
+          ],
+          "qualified_ids": [
+            27
+          ],
+          "top1_score": 0.85,
+          "first_rank": 1,
+          "mrr": 1.0,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 1.0,
+          "qualified_hit5": 1.0,
+          "elapsed_ms": 0.4
+        },
+        {
+          "id": "Q53",
+          "category": "short_code_hard",
+          "kind": "review",
+          "query": "闷痘",
+          "expected_ids": [
+            21
+          ],
+          "top5_ids": [
+            21
+          ],
+          "qualified_ids": [
+            21
+          ],
+          "top1_score": 0.85,
+          "first_rank": 1,
+          "mrr": 1.0,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 1.0,
+          "qualified_hit5": 1.0,
+          "elapsed_ms": 0.5
+        },
+        {
+          "id": "Q54",
+          "category": "short_code_hard",
+          "kind": "review",
+          "query": "水渍斑点",
+          "expected_ids": [
+            12
+          ],
+          "top5_ids": [
+            12,
+            26,
+            11,
+            6,
+            46
+          ],
+          "qualified_ids": [
+            12
+          ],
+          "top1_score": 0.85,
+          "first_rank": 1,
+          "mrr": 1.0,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 1.0,
+          "qualified_hit5": 1.0,
+          "elapsed_ms": 0.67
+        },
+        {
+          "id": "Q55",
+          "category": "short_code_hard",
+          "kind": "review",
+          "query": "金属充电触点",
+          "expected_ids": [
+            46
+          ],
+          "top5_ids": [
+            46,
+            40,
+            12,
+            26,
+            44
+          ],
+          "qualified_ids": [
+            46
+          ],
+          "top1_score": 0.85,
+          "first_rank": 1,
+          "mrr": 1.0,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 1.0,
+          "qualified_hit5": 1.0,
+          "elapsed_ms": 0.57
+        },
+        {
+          "id": "Q56",
+          "category": "multi_target_hard",
+          "kind": "product",
+          "query": "可拆洗",
+          "expected_ids": [
+            4,
+            15
+          ],
+          "top5_ids": [
+            15,
+            4,
+            2,
+            8,
+            20
+          ],
+          "qualified_ids": [
+            15,
+            4
+          ],
+          "top1_score": 0.85,
+          "first_rank": 1,
+          "mrr": 1.0,
+          "hit1": 0.5,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 1.0,
+          "qualified_hit5": 1.0,
+          "elapsed_ms": 0.44
+        },
+        {
+          "id": "Q57",
+          "category": "multi_target_hard",
+          "kind": "product",
+          "query": "偏大 偏小 尺码",
+          "expected_ids": [
+            1,
+            20
+          ],
+          "top5_ids": [
+            20,
+            1,
+            3,
+            19,
+            16
+          ],
+          "qualified_ids": [
+            20
+          ],
+          "top1_score": 0.6833,
+          "first_rank": 1,
+          "mrr": 1.0,
+          "hit1": 0.5,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 0.5,
+          "qualified_hit5": 0.5,
+          "elapsed_ms": 0.45
+        },
+        {
+          "id": "Q58",
+          "category": "multi_target_hard",
+          "kind": "review",
+          "query": "包装破损 压痕",
+          "expected_ids": [
+            12,
+            46
+          ],
+          "top5_ids": [
+            46,
+            12,
+            37,
+            38,
+            14
+          ],
+          "qualified_ids": [
+            46,
+            12
+          ],
+          "top1_score": 0.725,
+          "first_rank": 1,
+          "mrr": 1.0,
+          "hit1": 0.5,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 1.0,
+          "qualified_hit5": 1.0,
+          "elapsed_ms": 0.45
+        },
+        {
+          "id": "Q59",
+          "category": "multi_target_hard",
+          "kind": "review",
+          "query": "尺码不准 偏大 标错",
+          "expected_ids": [
+            2,
+            30
+          ],
+          "top5_ids": [
+            30,
+            2,
+            19,
+            7,
+            36
+          ],
+          "qualified_ids": [],
+          "top1_score": 0.128,
+          "first_rank": 1,
+          "mrr": 1.0,
+          "hit1": 0.5,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 0.0,
+          "qualified_hit5": 0.0,
+          "elapsed_ms": 0.47
+        },
+        {
+          "id": "Q60",
+          "category": "multi_target_hard",
+          "kind": "review",
+          "query": "异味 刺鼻 味道大",
+          "expected_ids": [
+            26,
+            34
+          ],
+          "top5_ids": [
+            34,
+            26,
+            19,
+            27,
+            37
+          ],
+          "qualified_ids": [
+            34
+          ],
+          "top1_score": 0.6,
+          "first_rank": 1,
+          "mrr": 1.0,
+          "hit1": 0.5,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 0.5,
+          "qualified_hit5": 0.5,
+          "elapsed_ms": 0.46
+        }
+      ]
+    },
+    "hybrid": {
+      "mode": "hybrid",
+      "overall": {
+        "count": 60,
+        "recall_at_1": 92.5,
+        "recall_at_3": 100.0,
+        "recall_at_5": 100.0,
+        "qualified_recall_at_3": 100.0,
+        "qualified_recall_at_5": 100.0,
+        "mrr_at_5": 0.9833
+      },
+      "by_category": {
+        "spec_exact": {
+          "count": 10,
+          "recall_at_1": 100.0,
+          "recall_at_3": 100.0,
+          "recall_at_5": 100.0,
+          "qualified_recall_at_3": 100.0,
+          "qualified_recall_at_5": 100.0,
+          "mrr_at_5": 1.0
+        },
+        "defect_keyword": {
+          "count": 12,
+          "recall_at_1": 100.0,
+          "recall_at_3": 100.0,
+          "recall_at_5": 100.0,
+          "qualified_recall_at_3": 100.0,
+          "qualified_recall_at_5": 100.0,
+          "mrr_at_5": 1.0
+        },
+        "semantic_colloquial": {
+          "count": 14,
+          "recall_at_1": 100.0,
+          "recall_at_3": 100.0,
+          "recall_at_5": 100.0,
+          "qualified_recall_at_3": 100.0,
+          "qualified_recall_at_5": 100.0,
+          "mrr_at_5": 1.0
+        },
+        "multimodal_image": {
+          "count": 4,
+          "recall_at_1": 100.0,
+          "recall_at_3": 100.0,
+          "recall_at_5": 100.0,
+          "qualified_recall_at_3": 100.0,
+          "qualified_recall_at_5": 100.0,
+          "mrr_at_5": 1.0
+        },
+        "short_code_hard": {
+          "count": 15,
+          "recall_at_1": 86.67,
+          "recall_at_3": 100.0,
+          "recall_at_5": 100.0,
+          "qualified_recall_at_3": 100.0,
+          "qualified_recall_at_5": 100.0,
+          "mrr_at_5": 0.9333
+        },
+        "multi_target_hard": {
+          "count": 5,
+          "recall_at_1": 50.0,
+          "recall_at_3": 100.0,
+          "recall_at_5": 100.0,
+          "qualified_recall_at_3": 100.0,
+          "qualified_recall_at_5": 100.0,
+          "mrr_at_5": 1.0
+        }
+      },
+      "latency_ms": {
+        "mean": 3.68,
+        "p50": 3.26,
+        "p95": 5.59
+      },
+      "details": [
+        {
+          "id": "Q01",
+          "category": "spec_exact",
+          "kind": "product",
+          "query": "500ml 不锈钢保温杯",
+          "expected_ids": [
+            4
+          ],
+          "top5_ids": [
+            4,
+            12,
+            6,
+            9,
+            17
+          ],
+          "qualified_ids": [
+            4,
+            12,
+            6,
+            9
+          ],
+          "top1_score": 0.8045,
+          "first_rank": 1,
+          "mrr": 1.0,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 1.0,
+          "qualified_hit5": 1.0,
+          "elapsed_ms": 7.19
+        },
+        {
+          "id": "Q02",
+          "category": "spec_exact",
+          "kind": "product",
+          "query": "SPF50 防水防汗 油皮",
+          "expected_ids": [
+            9
+          ],
+          "top5_ids": [
+            9,
+            2,
+            11,
+            4,
+            13
+          ],
+          "qualified_ids": [
+            9,
+            2,
+            4
+          ],
+          "top1_score": 0.8885,
+          "first_rank": 1,
+          "mrr": 1.0,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 1.0,
+          "qualified_hit5": 1.0,
+          "elapsed_ms": 4.05
+        },
+        {
+          "id": "Q03",
+          "category": "spec_exact",
+          "kind": "product",
+          "query": "87键 热插拔 青轴",
+          "expected_ids": [
+            10
+          ],
+          "top5_ids": [
+            10,
+            14,
+            16,
+            15,
+            13
+          ],
+          "qualified_ids": [
+            10,
+            14,
+            15
+          ],
+          "top1_score": 0.9217,
+          "first_rank": 1,
+          "mrr": 1.0,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 1.0,
+          "qualified_hit5": 1.0,
+          "elapsed_ms": 3.27
+        },
+        {
+          "id": "Q04",
+          "category": "spec_exact",
+          "kind": "product",
+          "query": "2.4G 续航12个月 静音按键",
+          "expected_ids": [
+            16
+          ],
+          "top5_ids": [
+            16,
+            3,
+            18,
+            10,
+            14
+          ],
+          "qualified_ids": [
+            16,
+            3,
+            18,
+            14
+          ],
+          "top1_score": 0.8722,
+          "first_rank": 1,
+          "mrr": 1.0,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 1.0,
+          "qualified_hit5": 1.0,
+          "elapsed_ms": 5.39
+        },
+        {
+          "id": "Q05",
+          "category": "spec_exact",
+          "kind": "product",
+          "query": "32cm 无涂层 电磁炉燃气灶",
+          "expected_ids": [
+            12
+          ],
+          "top5_ids": [
+            12,
+            16,
+            18,
+            14,
+            15
+          ],
+          "qualified_ids": [
+            12,
+            16,
+            18
+          ],
+          "top1_score": 0.9207,
+          "first_rank": 1,
+          "mrr": 1.0,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 1.0,
+          "qualified_hit5": 1.0,
+          "elapsed_ms": 4.04
+        },
+        {
+          "id": "Q06",
+          "category": "spec_exact",
+          "kind": "product",
+          "query": "10mm 加厚 收纳绑带",
+          "expected_ids": [
+            11
+          ],
+          "top5_ids": [
+            11,
+            5,
+            20,
+            14,
+            13
+          ],
+          "qualified_ids": [
+            11,
+            5,
+            20,
+            14
+          ],
+          "top1_score": 0.8221,
+          "first_rank": 1,
+          "mrr": 1.0,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 1.0,
+          "qualified_hit5": 1.0,
+          "elapsed_ms": 3.98
+        },
+        {
+          "id": "Q07",
+          "category": "spec_exact",
+          "kind": "product",
+          "query": "6位插孔 独立开关 1.8米",
+          "expected_ids": [
+            14
+          ],
+          "top5_ids": [
+            14,
+            3,
+            4,
+            10,
+            6
+          ],
+          "qualified_ids": [
+            14,
+            3,
+            4,
+            10
+          ],
+          "top1_score": 0.9339,
+          "first_rank": 1,
+          "mrr": 1.0,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 1.0,
+          "qualified_hit5": 1.0,
+          "elapsed_ms": 3.58
+        },
+        {
+          "id": "Q08",
+          "category": "spec_exact",
+          "kind": "product",
+          "query": "2L 低泡易漂 浓缩机洗",
+          "expected_ids": [
+            8
+          ],
+          "top5_ids": [
+            8,
+            2,
+            15,
+            4,
+            10
+          ],
+          "qualified_ids": [
+            8,
+            2,
+            15
+          ],
+          "top1_score": 0.8908,
+          "first_rank": 1,
+          "mrr": 1.0,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 1.0,
+          "qualified_hit5": 1.0,
+          "elapsed_ms": 6.13
+        },
+        {
+          "id": "Q09",
+          "category": "spec_exact",
+          "kind": "product",
+          "query": "200片 3岁以上 益智",
+          "expected_ids": [
+            7
+          ],
+          "top5_ids": [
+            7,
+            18,
+            6,
+            20,
+            19
+          ],
+          "qualified_ids": [
+            7,
+            18,
+            6,
+            20,
+            19
+          ],
+          "top1_score": 0.8993,
+          "first_rank": 1,
+          "mrr": 1.0,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 1.0,
+          "qualified_hit5": 1.0,
+          "elapsed_ms": 3.77
+        },
+        {
+          "id": "Q10",
+          "category": "spec_exact",
+          "kind": "product",
+          "query": "90% 白鸭绒 尺码偏小",
+          "expected_ids": [
+            20
+          ],
+          "top5_ids": [
+            20,
+            1,
+            7,
+            10,
+            3
+          ],
+          "qualified_ids": [
+            20,
+            1,
+            7,
+            10
+          ],
+          "top1_score": 0.881,
+          "first_rank": 1,
+          "mrr": 1.0,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 1.0,
+          "qualified_hit5": 1.0,
+          "elapsed_ms": 3.06
+        },
+        {
+          "id": "Q11",
+          "category": "defect_keyword",
+          "kind": "review",
+          "query": "鞋底开胶 质量差",
+          "expected_ids": [
+            3
+          ],
+          "top5_ids": [
+            3,
+            4,
+            45,
+            38,
+            2
+          ],
+          "qualified_ids": [
+            3,
+            4,
+            45,
+            38,
+            2
+          ],
+          "top1_score": 0.824,
+          "first_rank": 1,
+          "mrr": 1.0,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 1.0,
+          "qualified_hit5": 1.0,
+          "elapsed_ms": 3.02
+        },
+        {
+          "id": "Q12",
+          "category": "defect_keyword",
+          "kind": "review",
+          "query": "鞋帮磨脚",
+          "expected_ids": [
+            45
+          ],
+          "top5_ids": [
+            45,
+            4,
+            1,
+            2,
+            3
+          ],
+          "qualified_ids": [
+            45,
+            4,
+            1,
+            2,
+            3
+          ],
+          "top1_score": 0.7664,
+          "first_rank": 1,
+          "mrr": 1.0,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 1.0,
+          "qualified_hit5": 1.0,
+          "elapsed_ms": 4.32
+        },
+        {
+          "id": "Q13",
+          "category": "defect_keyword",
+          "kind": "review",
+          "query": "洗一次缩水严重短了一截",
+          "expected_ids": [
+            6
+          ],
+          "top5_ids": [
+            6,
+            5,
+            30,
+            43,
+            19
+          ],
+          "qualified_ids": [
+            6,
+            5,
+            30,
+            43,
+            19
+          ],
+          "top1_score": 0.8139,
+          "first_rank": 1,
+          "mrr": 1.0,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 1.0,
+          "qualified_hit5": 1.0,
+          "elapsed_ms": 4.47
+        },
+        {
+          "id": "Q14",
+          "category": "defect_keyword",
+          "kind": "review",
+          "query": "右耳没声音 次品",
+          "expected_ids": [
+            8
+          ],
+          "top5_ids": [
+            8,
+            9,
+            10,
+            46,
+            36
+          ],
+          "qualified_ids": [
+            8,
+            9,
+            10,
+            46,
+            36
+          ],
+          "top1_score": 0.8955,
+          "first_rank": 1,
+          "mrr": 1.0,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 1.0,
+          "qualified_hit5": 1.0,
+          "elapsed_ms": 3.6
+        },
+        {
+          "id": "Q15",
+          "category": "defect_keyword",
+          "kind": "review",
+          "query": "拉链容易卡住",
+          "expected_ids": [
+            14
+          ],
+          "top5_ids": [
+            14,
+            36,
+            32,
+            37,
+            40
+          ],
+          "qualified_ids": [
+            14,
+            36,
+            32,
+            40
+          ],
+          "top1_score": 0.7284,
+          "first_rank": 1,
+          "mrr": 1.0,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 1.0,
+          "qualified_hit5": 1.0,
+          "elapsed_ms": 2.87
+        },
+        {
+          "id": "Q16",
+          "category": "defect_keyword",
+          "kind": "review",
+          "query": "刀刃有缺口 返修货",
+          "expected_ids": [
+            16
+          ],
+          "top5_ids": [
+            16,
+            23,
+            15,
+            46,
+            12
+          ],
+          "qualified_ids": [
+            16,
+            23,
+            15,
+            46,
+            12
+          ],
+          "top1_score": 0.9471,
+          "first_rank": 1,
+          "mrr": 1.0,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 1.0,
+          "qualified_hit5": 1.0,
+          "elapsed_ms": 2.67
+        },
+        {
+          "id": "Q17",
+          "category": "defect_keyword",
+          "kind": "review",
+          "query": "少了零件 补发很慢",
+          "expected_ids": [
+            18
+          ],
+          "top5_ids": [
+            18,
+            33,
+            36,
+            34,
+            16
+          ],
+          "qualified_ids": [
+            18,
+            33,
+            36,
+            34,
+            16
+          ],
+          "top1_score": 0.8553,
+          "first_rank": 1,
+          "mrr": 1.0,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 1.0,
+          "qualified_hit5": 1.0,
+          "elapsed_ms": 4.58
+        },
+        {
+          "id": "Q18",
+          "category": "defect_keyword",
+          "kind": "review",
+          "query": "手柄焊接毛刺割手",
+          "expected_ids": [
+            27
+          ],
+          "top5_ids": [
+            27,
+            34,
+            12,
+            40,
+            16
+          ],
+          "qualified_ids": [
+            27,
+            16
+          ],
+          "top1_score": 0.7542,
+          "first_rank": 1,
+          "mrr": 1.0,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 1.0,
+          "qualified_hit5": 1.0,
+          "elapsed_ms": 3.12
+        },
+        {
+          "id": "Q19",
+          "category": "defect_keyword",
+          "kind": "review",
+          "query": "XL 穿起来像 M 尺码标错",
+          "expected_ids": [
+            30
+          ],
+          "top5_ids": [
+            30,
+            2,
+            32,
+            7,
+            19
+          ],
+          "qualified_ids": [
+            30,
+            2,
+            32,
+            7,
+            19
+          ],
+          "top1_score": 0.885,
+          "first_rank": 1,
+          "mrr": 1.0,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 1.0,
+          "qualified_hit5": 1.0,
+          "elapsed_ms": 3.2
+        },
+        {
+          "id": "Q20",
+          "category": "defect_keyword",
+          "kind": "review",
+          "query": "开关按下去弹不起来",
+          "expected_ids": [
+            32
+          ],
+          "top5_ids": [
+            32,
+            42,
+            34,
+            33,
+            38
+          ],
+          "qualified_ids": [
+            32,
+            42,
+            34,
+            33,
+            38
+          ],
+          "top1_score": 0.8691,
+          "first_rank": 1,
+          "mrr": 1.0,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 1.0,
+          "qualified_hit5": 1.0,
+          "elapsed_ms": 2.79
+        },
+        {
+          "id": "Q21",
+          "category": "defect_keyword",
+          "kind": "review",
+          "query": "肩带缝线开了",
+          "expected_ids": [
+            38
+          ],
+          "top5_ids": [
+            38,
+            32,
+            3,
+            34,
+            37
+          ],
+          "qualified_ids": [
+            38,
+            32,
+            3,
+            34
+          ],
+          "top1_score": 0.8011,
+          "first_rank": 1,
+          "mrr": 1.0,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 1.0,
+          "qualified_hit5": 1.0,
+          "elapsed_ms": 2.66
+        },
+        {
+          "id": "Q22",
+          "category": "defect_keyword",
+          "kind": "review",
+          "query": "充绒不均匀 一边厚一边薄",
+          "expected_ids": [
+            44
+          ],
+          "top5_ids": [
+            44,
+            43,
+            25,
+            40,
+            28
+          ],
+          "qualified_ids": [
+            44,
+            43,
+            25,
+            40
+          ],
+          "top1_score": 0.9293,
+          "first_rank": 1,
+          "mrr": 1.0,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 1.0,
+          "qualified_hit5": 1.0,
+          "elapsed_ms": 4.89
+        },
+        {
+          "id": "Q23",
+          "category": "semantic_colloquial",
+          "kind": "review",
+          "query": "走久了脚底痛不够柔软",
+          "expected_ids": [
+            4
+          ],
+          "top5_ids": [
+            4,
+            3,
+            25,
+            45,
+            1
+          ],
+          "qualified_ids": [
+            4,
+            3,
+            25,
+            45,
+            1
+          ],
+          "top1_score": 0.5985,
+          "first_rank": 1,
+          "mrr": 1.0,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 1.0,
+          "qualified_hit5": 1.0,
+          "elapsed_ms": 4.0
+        },
+        {
+          "id": "Q24",
+          "category": "semantic_colloquial",
+          "kind": "review",
+          "query": "穿着太宽松客服让垫鞋垫",
+          "expected_ids": [
+            2
+          ],
+          "top5_ids": [
+            2,
+            4,
+            25,
+            18,
+            26
+          ],
+          "qualified_ids": [
+            2,
+            4,
+            25,
+            18,
+            26
+          ],
+          "top1_score": 0.7712,
+          "first_rank": 1,
+          "mrr": 1.0,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 1.0,
+          "qualified_hit5": 1.0,
+          "elapsed_ms": 2.92
+        },
+        {
+          "id": "Q25",
+          "category": "semantic_colloquial",
+          "kind": "review",
+          "query": "坐地铁太吵隔音不行",
+          "expected_ids": [
+            9
+          ],
+          "top5_ids": [
+            9,
+            8,
+            35,
+            10,
+            3
+          ],
+          "qualified_ids": [
+            9,
+            8,
+            35,
+            10
+          ],
+          "top1_score": 0.6435,
+          "first_rank": 1,
+          "mrr": 1.0,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 1.0,
+          "qualified_hit5": 1.0,
+          "elapsed_ms": 2.76
+        },
+        {
+          "id": "Q26",
+          "category": "semantic_colloquial",
+          "kind": "review",
+          "query": "底座充不进电接触有问题",
+          "expected_ids": [
+            40
+          ],
+          "top5_ids": [
+            40,
+            32,
+            31,
+            36,
+            46
+          ],
+          "qualified_ids": [
+            40,
+            32,
+            31,
+            36,
+            46
+          ],
+          "top1_score": 0.7731,
+          "first_rank": 1,
+          "mrr": 1.0,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 1.0,
+          "qualified_hit5": 1.0,
+          "elapsed_ms": 4.38
+        },
+        {
+          "id": "Q27",
+          "category": "semantic_colloquial",
+          "kind": "review",
+          "query": "打开有刺鼻臭味怀疑不达标",
+          "expected_ids": [
+            34
+          ],
+          "top5_ids": [
+            34,
+            26,
+            8,
+            19,
+            32
+          ],
+          "qualified_ids": [
+            34,
+            26,
+            8,
+            19,
+            32
+          ],
+          "top1_score": 0.6312,
+          "first_rank": 1,
+          "mrr": 1.0,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 1.0,
+          "qualified_hit5": 1.0,
+          "elapsed_ms": 4.73
+        },
+        {
+          "id": "Q28",
+          "category": "semantic_colloquial",
+          "kind": "review",
+          "query": "涂在脸上长闭口闷痘不适合油肌",
+          "expected_ids": [
+            21
+          ],
+          "top5_ids": [
+            21,
+            22,
+            34,
+            39,
+            26
+          ],
+          "qualified_ids": [
+            21,
+            22,
+            26
+          ],
+          "top1_score": 0.6562,
+          "first_rank": 1,
+          "mrr": 1.0,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 1.0,
+          "qualified_hit5": 1.0,
+          "elapsed_ms": 3.07
+        },
+        {
+          "id": "Q29",
+          "category": "semantic_colloquial",
+          "kind": "review",
+          "query": "按键坏了失灵正在退货",
+          "expected_ids": [
+            23
+          ],
+          "top5_ids": [
+            23,
+            16,
+            42,
+            32,
+            24
+          ],
+          "qualified_ids": [
+            23,
+            16,
+            42,
+            32,
+            24
+          ],
+          "top1_score": 0.7743,
+          "first_rank": 1,
+          "mrr": 1.0,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 1.0,
+          "qualified_hit5": 1.0,
+          "elapsed_ms": 2.88
+        },
+        {
+          "id": "Q30",
+          "category": "semantic_colloquial",
+          "kind": "review",
+          "query": "偶尔会卡顿换了新电池正常了",
+          "expected_ids": [
+            36
+          ],
+          "top5_ids": [
+            36,
+            40,
+            42,
+            14,
+            32
+          ],
+          "qualified_ids": [
+            36,
+            40,
+            42,
+            32
+          ],
+          "top1_score": 0.6861,
+          "first_rank": 1,
+          "mrr": 1.0,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 1.0,
+          "qualified_hit5": 1.0,
+          "elapsed_ms": 3.28
+        },
+        {
+          "id": "Q31",
+          "category": "semantic_colloquial",
+          "kind": "review",
+          "query": "按键太松轻轻碰到就乱跳档位",
+          "expected_ids": [
+            42
+          ],
+          "top5_ids": [
+            42,
+            32,
+            2,
+            23,
+            3
+          ],
+          "qualified_ids": [
+            42,
+            32,
+            2,
+            23,
+            3
+          ],
+          "top1_score": 0.6569,
+          "first_rank": 1,
+          "mrr": 1.0,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 1.0,
+          "qualified_hit5": 1.0,
+          "elapsed_ms": 5.64
+        },
+        {
+          "id": "Q32",
+          "category": "semantic_colloquial",
+          "kind": "review",
+          "query": "收纳支架廉价感太重",
+          "expected_ids": [
+            15
+          ],
+          "top5_ids": [
+            15,
+            2,
+            7,
+            34,
+            3
+          ],
+          "qualified_ids": [
+            15,
+            2,
+            34
+          ],
+          "top1_score": 0.5887,
+          "first_rank": 1,
+          "mrr": 1.0,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 1.0,
+          "qualified_hit5": 1.0,
+          "elapsed_ms": 4.25
+        },
+        {
+          "id": "Q33",
+          "category": "semantic_colloquial",
+          "kind": "product",
+          "query": "适合学生背负减压分格多的包",
+          "expected_ids": [
+            5
+          ],
+          "top5_ids": [
+            5,
+            17,
+            9,
+            8,
+            7
+          ],
+          "qualified_ids": [
+            5,
+            17
+          ],
+          "top1_score": 0.5851,
+          "first_rank": 1,
+          "mrr": 1.0,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 1.0,
+          "qualified_hit5": 1.0,
+          "elapsed_ms": 2.8
+        },
+        {
+          "id": "Q34",
+          "category": "semantic_colloquial",
+          "kind": "product",
+          "query": "晚上看书学习用的USB充电护眼灯",
+          "expected_ids": [
+            19
+          ],
+          "top5_ids": [
+            19,
+            18,
+            14,
+            5,
+            8
+          ],
+          "qualified_ids": [
+            19
+          ],
+          "top1_score": 0.641,
+          "first_rank": 1,
+          "mrr": 1.0,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 1.0,
+          "qualified_hit5": 1.0,
+          "elapsed_ms": 2.58
+        },
+        {
+          "id": "Q35",
+          "category": "semantic_colloquial",
+          "kind": "product",
+          "query": "声波震动配两支刷头一个月充一次电",
+          "expected_ids": [
+            18
+          ],
+          "top5_ids": [
+            18,
+            16,
+            10,
+            15,
+            3
+          ],
+          "qualified_ids": [
+            18,
+            16,
+            10,
+            3
+          ],
+          "top1_score": 0.7067,
+          "first_rank": 1,
+          "mrr": 1.0,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 1.0,
+          "qualified_hit5": 1.0,
+          "elapsed_ms": 2.62
+        },
+        {
+          "id": "Q36",
+          "category": "semantic_colloquial",
+          "kind": "product",
+          "query": "纯棉多颜色水洗会稍微变小",
+          "expected_ids": [
+            2
+          ],
+          "top5_ids": [
+            2,
+            20,
+            15,
+            8,
+            4
+          ],
+          "qualified_ids": [
+            2,
+            20,
+            15,
+            8
+          ],
+          "top1_score": 0.6611,
+          "first_rank": 1,
+          "mrr": 1.0,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 1.0,
+          "qualified_hit5": 1.0,
+          "elapsed_ms": 4.8
+        },
+        {
+          "id": "Q37",
+          "category": "multimodal_image",
+          "kind": "review",
+          "query": "黑色塑料杯盖侧面裂缝 瓦楞纸箱压痕褶皱",
+          "expected_ids": [
+            12
+          ],
+          "top5_ids": [
+            12,
+            46,
+            38,
+            15,
+            42
+          ],
+          "qualified_ids": [
+            12,
+            46,
+            38
+          ],
+          "top1_score": 0.7753,
+          "first_rank": 1,
+          "mrr": 1.0,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 1.0,
+          "qualified_hit5": 1.0,
+          "elapsed_ms": 3.24
+        },
+        {
+          "id": "Q38",
+          "category": "multimodal_image",
+          "kind": "review",
+          "query": "快递纸箱挤压破旧 瓶身水渍斑点",
+          "expected_ids": [
+            12
+          ],
+          "top5_ids": [
+            12,
+            46,
+            6,
+            11,
+            29
+          ],
+          "qualified_ids": [
+            12,
+            46,
+            6,
+            11
+          ],
+          "top1_score": 0.6969,
+          "first_rank": 1,
+          "mrr": 1.0,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 1.0,
+          "qualified_hit5": 1.0,
+          "elapsed_ms": 2.67
+        },
+        {
+          "id": "Q39",
+          "category": "multimodal_image",
+          "kind": "review",
+          "query": "右侧蓝牙耳机外壳接缝裂开露出银色内部组件",
+          "expected_ids": [
+            46
+          ],
+          "top5_ids": [
+            46,
+            8,
+            12,
+            38,
+            9
+          ],
+          "qualified_ids": [
+            46,
+            8,
+            12,
+            38,
+            9
+          ],
+          "top1_score": 0.7543,
+          "first_rank": 1,
+          "mrr": 1.0,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 1.0,
+          "qualified_hit5": 1.0,
+          "elapsed_ms": 3.17
+        },
+        {
+          "id": "Q40",
+          "category": "multimodal_image",
+          "kind": "review",
+          "query": "椭圆充电盒打开 金色金属触点 耳机仓划痕",
+          "expected_ids": [
+            46
+          ],
+          "top5_ids": [
+            46,
+            40,
+            8,
+            12,
+            36
+          ],
+          "qualified_ids": [
+            46,
+            40,
+            8,
+            12,
+            36
+          ],
+          "top1_score": 0.7245,
+          "first_rank": 1,
+          "mrr": 1.0,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 1.0,
+          "qualified_hit5": 1.0,
+          "elapsed_ms": 3.32
+        },
+        {
+          "id": "Q41",
+          "category": "short_code_hard",
+          "kind": "product",
+          "query": "1.8",
+          "expected_ids": [
+            14
+          ],
+          "top5_ids": [
+            14,
+            10,
+            3,
+            16,
+            20
+          ],
+          "qualified_ids": [
+            14
+          ],
+          "top1_score": 0.5214,
+          "first_rank": 1,
+          "mrr": 1.0,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 1.0,
+          "qualified_hit5": 1.0,
+          "elapsed_ms": 5.58
+        },
+        {
+          "id": "Q42",
+          "category": "short_code_hard",
+          "kind": "product",
+          "query": "32cm",
+          "expected_ids": [
+            12
+          ],
+          "top5_ids": [
+            12,
+            7,
+            18,
+            16,
+            20
+          ],
+          "qualified_ids": [
+            12,
+            7,
+            18,
+            16
+          ],
+          "top1_score": 0.5963,
+          "first_rank": 1,
+          "mrr": 1.0,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 1.0,
+          "qualified_hit5": 1.0,
+          "elapsed_ms": 2.88
+        },
+        {
+          "id": "Q43",
+          "category": "short_code_hard",
+          "kind": "product",
+          "query": "10mm",
+          "expected_ids": [
+            11
+          ],
+          "top5_ids": [
+            11,
+            2,
+            9,
+            14,
+            10
+          ],
+          "qualified_ids": [
+            11,
+            2,
+            9
+          ],
+          "top1_score": 0.5891,
+          "first_rank": 1,
+          "mrr": 1.0,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 1.0,
+          "qualified_hit5": 1.0,
+          "elapsed_ms": 2.71
+        },
+        {
+          "id": "Q44",
+          "category": "short_code_hard",
+          "kind": "product",
+          "query": "SPF50",
+          "expected_ids": [
+            9
+          ],
+          "top5_ids": [
+            9,
+            4,
+            2,
+            11,
+            17
+          ],
+          "qualified_ids": [
+            9,
+            4
+          ],
+          "top1_score": 0.7067,
+          "first_rank": 1,
+          "mrr": 1.0,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 1.0,
+          "qualified_hit5": 1.0,
+          "elapsed_ms": 2.94
+        },
+        {
+          "id": "Q45",
+          "category": "short_code_hard",
+          "kind": "product",
+          "query": "2.4G",
+          "expected_ids": [
+            16
+          ],
+          "top5_ids": [
+            16,
+            7,
+            8,
+            15,
+            12
+          ],
+          "qualified_ids": [
+            16,
+            7,
+            8
+          ],
+          "top1_score": 0.5912,
+          "first_rank": 1,
+          "mrr": 1.0,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 1.0,
+          "qualified_hit5": 1.0,
+          "elapsed_ms": 4.26
+        },
+        {
+          "id": "Q46",
+          "category": "short_code_hard",
+          "kind": "product",
+          "query": "87 键",
+          "expected_ids": [
+            10
+          ],
+          "top5_ids": [
+            10,
+            16,
+            14,
+            17,
+            3
+          ],
+          "qualified_ids": [
+            10,
+            16,
+            14
+          ],
+          "top1_score": 0.7526,
+          "first_rank": 1,
+          "mrr": 1.0,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 1.0,
+          "qualified_hit5": 1.0,
+          "elapsed_ms": 4.25
+        },
+        {
+          "id": "Q47",
+          "category": "short_code_hard",
+          "kind": "product",
+          "query": "200 片",
+          "expected_ids": [
+            7
+          ],
+          "top5_ids": [
+            7,
+            8,
+            20,
+            11,
+            18
+          ],
+          "qualified_ids": [
+            7,
+            8,
+            20,
+            11
+          ],
+          "top1_score": 0.6247,
+          "first_rank": 1,
+          "mrr": 1.0,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 1.0,
+          "qualified_hit5": 1.0,
+          "elapsed_ms": 2.82
+        },
+        {
+          "id": "Q48",
+          "category": "short_code_hard",
+          "kind": "product",
+          "query": "2L",
+          "expected_ids": [
+            8
+          ],
+          "top5_ids": [
+            8,
+            16,
+            18,
+            7,
+            12
+          ],
+          "qualified_ids": [
+            8,
+            16,
+            18,
+            7,
+            12
+          ],
+          "top1_score": 0.63,
+          "first_rank": 1,
+          "mrr": 1.0,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 1.0,
+          "qualified_hit5": 1.0,
+          "elapsed_ms": 2.78
+        },
+        {
+          "id": "Q49",
+          "category": "short_code_hard",
+          "kind": "product",
+          "query": "热插拔",
+          "expected_ids": [
+            10
+          ],
+          "top5_ids": [
+            10,
+            14,
+            4,
+            15,
+            13
+          ],
+          "qualified_ids": [
+            10,
+            14,
+            4,
+            15,
+            13
+          ],
+          "top1_score": 0.595,
+          "first_rank": 1,
+          "mrr": 1.0,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 1.0,
+          "qualified_hit5": 1.0,
+          "elapsed_ms": 2.76
+        },
+        {
+          "id": "Q50",
+          "category": "short_code_hard",
+          "kind": "review",
+          "query": "XL",
+          "expected_ids": [
+            30
+          ],
+          "top5_ids": [
+            30,
+            19,
+            6,
+            24,
+            20
+          ],
+          "qualified_ids": [
+            30
+          ],
+          "top1_score": 0.6367,
+          "first_rank": 1,
+          "mrr": 1.0,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 1.0,
+          "qualified_hit5": 1.0,
+          "elapsed_ms": 5.55
+        },
+        {
+          "id": "Q51",
+          "category": "short_code_hard",
+          "kind": "review",
+          "query": "返修货",
+          "expected_ids": [
+            16
+          ],
+          "top5_ids": [
+            16,
+            23,
+            34,
+            6,
+            20
+          ],
+          "qualified_ids": [
+            16,
+            23,
+            34,
+            6,
+            20
+          ],
+          "top1_score": 0.7013,
+          "first_rank": 1,
+          "mrr": 1.0,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 1.0,
+          "qualified_hit5": 1.0,
+          "elapsed_ms": 4.35
+        },
+        {
+          "id": "Q52",
+          "category": "short_code_hard",
+          "kind": "review",
+          "query": "毛刺",
+          "expected_ids": [
+            27
+          ],
+          "top5_ids": [
+            27,
+            34,
+            16,
+            31,
+            14
+          ],
+          "qualified_ids": [
+            27,
+            16
+          ],
+          "top1_score": 0.5765,
+          "first_rank": 1,
+          "mrr": 1.0,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 1.0,
+          "qualified_hit5": 1.0,
+          "elapsed_ms": 3.25
+        },
+        {
+          "id": "Q53",
+          "category": "short_code_hard",
+          "kind": "review",
+          "query": "闷痘",
+          "expected_ids": [
+            21
+          ],
+          "top5_ids": [
+            21,
+            26,
+            25,
+            32,
+            33
+          ],
+          "qualified_ids": [
+            21,
+            26,
+            25,
+            32,
+            33
+          ],
+          "top1_score": 0.6314,
+          "first_rank": 1,
+          "mrr": 1.0,
+          "hit1": 1.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 1.0,
+          "qualified_hit5": 1.0,
+          "elapsed_ms": 2.91
+        },
+        {
+          "id": "Q54",
+          "category": "short_code_hard",
+          "kind": "review",
+          "query": "水渍斑点",
+          "expected_ids": [
+            12
+          ],
+          "top5_ids": [
+            11,
+            12,
+            26,
+            6,
+            21
+          ],
+          "qualified_ids": [
+            11,
+            12,
+            21
+          ],
+          "top1_score": 0.3903,
+          "first_rank": 2,
+          "mrr": 0.5,
+          "hit1": 0.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 1.0,
+          "qualified_hit5": 1.0,
+          "elapsed_ms": 4.5
+        },
+        {
+          "id": "Q55",
+          "category": "short_code_hard",
+          "kind": "review",
+          "query": "金属充电触点",
+          "expected_ids": [
+            46
+          ],
+          "top5_ids": [
+            40,
+            46,
+            36,
+            39,
+            32
+          ],
+          "qualified_ids": [
+            40,
+            46,
+            36,
+            39,
+            32
+          ],
+          "top1_score": 0.5508,
+          "first_rank": 2,
+          "mrr": 0.5,
+          "hit1": 0.0,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 1.0,
+          "qualified_hit5": 1.0,
+          "elapsed_ms": 3.79
+        },
+        {
+          "id": "Q56",
+          "category": "multi_target_hard",
+          "kind": "product",
+          "query": "可拆洗",
+          "expected_ids": [
+            4,
+            15
+          ],
+          "top5_ids": [
+            15,
+            4,
+            2,
+            8,
+            20
+          ],
+          "qualified_ids": [
+            15,
+            4,
+            2,
+            8,
+            20
+          ],
+          "top1_score": 0.6533,
+          "first_rank": 1,
+          "mrr": 1.0,
+          "hit1": 0.5,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 1.0,
+          "qualified_hit5": 1.0,
+          "elapsed_ms": 2.57
+        },
+        {
+          "id": "Q57",
+          "category": "multi_target_hard",
+          "kind": "product",
+          "query": "偏大 偏小 尺码",
+          "expected_ids": [
+            1,
+            20
+          ],
+          "top5_ids": [
+            20,
+            1,
+            7,
+            19,
+            10
+          ],
+          "qualified_ids": [
+            20,
+            1,
+            7
+          ],
+          "top1_score": 0.5706,
+          "first_rank": 1,
+          "mrr": 1.0,
+          "hit1": 0.5,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 1.0,
+          "qualified_hit5": 1.0,
+          "elapsed_ms": 2.48
+        },
+        {
+          "id": "Q58",
+          "category": "multi_target_hard",
+          "kind": "review",
+          "query": "包装破损 压痕",
+          "expected_ids": [
+            12,
+            46
+          ],
+          "top5_ids": [
+            12,
+            46,
+            14,
+            16,
+            38
+          ],
+          "qualified_ids": [
+            12,
+            46,
+            14,
+            16,
+            38
+          ],
+          "top1_score": 0.6465,
+          "first_rank": 1,
+          "mrr": 1.0,
+          "hit1": 0.5,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 1.0,
+          "qualified_hit5": 1.0,
+          "elapsed_ms": 2.65
+        },
+        {
+          "id": "Q59",
+          "category": "multi_target_hard",
+          "kind": "review",
+          "query": "尺码不准 偏大 标错",
+          "expected_ids": [
+            2,
+            30
+          ],
+          "top5_ids": [
+            30,
+            2,
+            26,
+            19,
+            6
+          ],
+          "qualified_ids": [
+            30,
+            2,
+            26,
+            19,
+            6
+          ],
+          "top1_score": 0.6932,
+          "first_rank": 1,
+          "mrr": 1.0,
+          "hit1": 0.5,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 1.0,
+          "qualified_hit5": 1.0,
+          "elapsed_ms": 2.59
+        },
+        {
+          "id": "Q60",
+          "category": "multi_target_hard",
+          "kind": "review",
+          "query": "异味 刺鼻 味道大",
+          "expected_ids": [
+            26,
+            34
+          ],
+          "top5_ids": [
+            34,
+            26,
+            19,
+            27,
+            2
+          ],
+          "qualified_ids": [
+            34,
+            26,
+            19,
+            27
+          ],
+          "top1_score": 0.5555,
+          "first_rank": 1,
+          "mrr": 1.0,
+          "hit1": 0.5,
+          "hit3": 1.0,
+          "hit5": 1.0,
+          "qualified_hit3": 1.0,
+          "qualified_hit5": 1.0,
+          "elapsed_ms": 5.57
+        }
+      ]
+    }
+  },
+  "improved_cases": [
+    {
+      "id": "Q54",
+      "category": "极短规格/单术语（难例）",
+      "query": "水渍斑点",
+      "expected_ids": [
+        12
+      ],
+      "dense_rank": null,
+      "hybrid_rank": 2,
+      "dense_q_hit3": 0.0,
+      "hybrid_q_hit3": 100.0,
+      "dense_top1_score": 0.3902832269668579,
+      "hybrid_top1_score": 0.3903
+    },
+    {
+      "id": "Q55",
+      "category": "极短规格/单术语（难例）",
+      "query": "金属充电触点",
+      "expected_ids": [
+        46
+      ],
+      "dense_rank": 3,
+      "hybrid_rank": 2,
+      "dense_q_hit3": 100.0,
+      "hybrid_q_hit3": 100.0,
+      "dense_top1_score": 0.5507696866989136,
+      "hybrid_top1_score": 0.5508
+    }
+  ]
+}

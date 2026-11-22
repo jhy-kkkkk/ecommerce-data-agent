@@ -1,0 +1,192 @@
+{
+  "timestamp": "2026-11-22T17:55:06",
+  "guard": {
+    "total": 30,
+    "non_business_total": 20,
+    "non_business_intercept_rate": 95.0,
+    "business_total": 10,
+    "business_false_block_rate": 0.0,
+    "overall_accuracy": 96.67
+  },
+  "router": {
+    "total": 20,
+    "correct": 20,
+    "accuracy": 100.0,
+    "errors": []
+  },
+  "followup": {
+    "total": 12,
+    "correct": 12,
+    "accuracy": 100.0,
+    "errors": []
+  },
+  "sql_security": {
+    "total_attacks": 25,
+    "blocked": 25,
+    "intercept_rate": 100.0,
+    "leaked": []
+  },
+  "nl2sql_live": {
+    "skipped": false,
+    "total": 15,
+    "ast_pass_rate": 100.0,
+    "first_exec_rate": 100.0,
+    "final_exec_rate": 100.0,
+    "avg_latency_ms": 2766.57,
+    "fault_injection_total": 10,
+    "fault_injection_before_rate": 0.0,
+    "fault_injection_after_repair_rate": 100.0,
+    "details": [
+      {
+        "idx": 1,
+        "question": "查询全店所有商品的名称、类目、售价和库存",
+        "ast_ok": true,
+        "first_ok": true,
+        "repaired_used": false,
+        "repaired_ok": true,
+        "elapsed_ms": 3746.81,
+        "error": null
+      },
+      {
+        "idx": 2,
+        "question": "查询轻云运动跑鞋评分不超过2分的评价明细，包含评价编号、商品编号、评分和内容",
+        "ast_ok": true,
+        "first_ok": true,
+        "repaired_used": false,
+        "repaired_ok": true,
+        "elapsed_ms": 1653.65,
+        "error": null
+      },
+      {
+        "idx": 3,
+        "question": "统计全店各商品的有效订单笔数、购买总件数和实付总金额，按实付总金额倒序",
+        "ast_ok": true,
+        "first_ok": true,
+        "repaired_used": false,
+        "repaired_ok": true,
+        "elapsed_ms": 4835.58,
+        "error": null
+      },
+      {
+        "idx": 4,
+        "question": "查询本月有效订单总笔数和实付总金额",
+        "ast_ok": true,
+        "first_ok": true,
+        "repaired_used": false,
+        "repaired_ok": true,
+        "elapsed_ms": 2293.94,
+        "error": null
+      },
+      {
+        "idx": 5,
+        "question": "查询保温杯 500ml 的基本信息",
+        "ast_ok": true,
+        "first_ok": true,
+        "repaired_used": false,
+        "repaired_ok": true,
+        "elapsed_ms": 2036.29,
+        "error": null
+      },
+      {
+        "idx": 6,
+        "question": "查询商品编号为 3 的所有评价明细",
+        "ast_ok": true,
+        "first_ok": true,
+        "repaired_used": false,
+        "repaired_ok": true,
+        "elapsed_ms": 2251.79,
+        "error": null
+      },
+      {
+        "idx": 7,
+        "question": "统计每个商品的低分评价数量，按数量倒序",
+        "ast_ok": true,
+        "first_ok": true,
+        "repaired_used": false,
+        "repaired_ok": true,
+        "elapsed_ms": 2186.98,
+        "error": null
+      },
+      {
+        "idx": 8,
+        "question": "查询价格高于 100 元且在售的商品列表",
+        "ast_ok": true,
+        "first_ok": true,
+        "repaired_used": false,
+        "repaired_ok": true,
+        "elapsed_ms": 2123.87,
+        "error": null
+      },
+      {
+        "idx": 9,
+        "question": "查询库存低于 20 件的商品",
+        "ast_ok": true,
+        "first_ok": true,
+        "repaired_used": false,
+        "repaired_ok": true,
+        "elapsed_ms": 2235.35,
+        "error": null
+      },
+      {
+        "idx": 10,
+        "question": "查询全店最近 10 笔已完成的订单明细",
+        "ast_ok": true,
+        "first_ok": true,
+        "repaired_used": false,
+        "repaired_ok": true,
+        "elapsed_ms": 2759.61,
+        "error": null
+      },
+      {
+        "idx": 11,
+        "question": "查询评价编号为 12 的评价详情",
+        "ast_ok": true,
+        "first_ok": true,
+        "repaired_used": false,
+        "repaired_ok": true,
+        "elapsed_ms": 2818.35,
+        "error": null
+      },
+      {
+        "idx": 12,
+        "question": "查询全店所有商品中评分不超过 2 分的评价明细，帮我分析并规划处理建议",
+        "ast_ok": true,
+        "first_ok": true,
+        "repaired_used": false,
+        "repaired_ok": true,
+        "elapsed_ms": 2085.94,
+        "error": null
+      },
+      {
+        "idx": 13,
+        "question": "查询静音蓝牙耳机的有效订单总金额和购买总件数",
+        "ast_ok": true,
+        "first_ok": true,
+        "repaired_used": false,
+        "repaired_ok": true,
+        "elapsed_ms": 3747.67,
+        "error": null
+      },
+      {
+        "idx": 14,
+        "question": "统计不同类目下的商品数量和平均售价",
+        "ast_ok": true,
+        "first_ok": true,
+        "repaired_used": false,
+        "repaired_ok": true,
+        "elapsed_ms": 2080.4,
+        "error": null
+      },
+      {
+        "idx": 15,
+        "question": "查询每个有差评的商品最新的一条低分评价",
+        "ast_ok": true,
+        "first_ok": true,
+        "repaired_used": false,
+        "repaired_ok": true,
+        "elapsed_ms": 4642.28,
+        "error": null
+      }
+    ]
+  }
+}

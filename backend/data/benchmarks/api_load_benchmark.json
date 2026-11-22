@@ -1,0 +1,108 @@
+{
+  "timestamp": "2026-11-22T17:52:30",
+  "sse_entry_guard": [
+    {
+      "concurrency": 10,
+      "total_requests": 100,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "qps": 359.76,
+      "ttft_p50_ms": 21.08,
+      "ttft_p95_ms": 33.32,
+      "rt_p50_ms": 21.12,
+      "rt_p95_ms": 33.35,
+      "rt_mean_ms": 22.33
+    },
+    {
+      "concurrency": 30,
+      "total_requests": 100,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "qps": 380.9,
+      "ttft_p50_ms": 61.98,
+      "ttft_p95_ms": 85.82,
+      "rt_p50_ms": 62.01,
+      "rt_p95_ms": 85.85,
+      "rt_mean_ms": 61.13
+    },
+    {
+      "concurrency": 50,
+      "total_requests": 100,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "qps": 296.16,
+      "ttft_p50_ms": 144.69,
+      "ttft_p95_ms": 176.72,
+      "rt_p50_ms": 144.74,
+      "rt_p95_ms": 176.77,
+      "rt_mean_ms": 143.35
+    }
+  ],
+  "sse_streaming_framework": [
+    {
+      "concurrency": 10,
+      "total_requests": 100,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "qps": 240.31,
+      "ttft_p50_ms": 33.39,
+      "ttft_p95_ms": 69.41,
+      "rt_p50_ms": 33.43,
+      "rt_p95_ms": 69.47,
+      "rt_mean_ms": 38.36
+    },
+    {
+      "concurrency": 30,
+      "total_requests": 100,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "qps": 281.35,
+      "ttft_p50_ms": 77.26,
+      "ttft_p95_ms": 127.88,
+      "rt_p50_ms": 77.34,
+      "rt_p95_ms": 127.91,
+      "rt_mean_ms": 84.69
+    },
+    {
+      "concurrency": 50,
+      "total_requests": 100,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "qps": 341.8,
+      "ttft_p50_ms": 126.43,
+      "ttft_p95_ms": 162.42,
+      "rt_p50_ms": 126.49,
+      "rt_p95_ms": 162.47,
+      "rt_mean_ms": 127.99
+    }
+  ],
+  "hybrid_retrieval_concurrent": [
+    {
+      "concurrency": 10,
+      "total_requests": 120,
+      "errors": 0,
+      "qps": 139.81,
+      "p50_ms": 37.2,
+      "p95_ms": 152.9,
+      "p99_ms": 228.48
+    },
+    {
+      "concurrency": 30,
+      "total_requests": 120,
+      "errors": 0,
+      "qps": 139.66,
+      "p50_ms": 28.49,
+      "p95_ms": 90.96,
+      "p99_ms": 150.58
+    },
+    {
+      "concurrency": 50,
+      "total_requests": 120,
+      "errors": 0,
+      "qps": 139.2,
+      "p50_ms": 31.27,
+      "p95_ms": 114.5,
+      "p99_ms": 157.76
+    }
+  ]
+}

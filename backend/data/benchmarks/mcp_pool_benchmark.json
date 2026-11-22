@@ -1,0 +1,81 @@
+{
+  "timestamp": "2026-11-22T16:33:25",
+  "environment": {
+    "os": "Windows 11",
+    "python": "3.14.0",
+    "cpu_count": 8,
+    "oneshot_runs": 8,
+    "pool_runs": 40,
+    "concurrent_runs": 40,
+    "concurrency": 4,
+    "pool_size": 2
+  },
+  "scenarios": [
+    {
+      "scenario": "MCP 通信与协议层开销（health_check_tool）",
+      "tool": "health_check_tool",
+      "arguments": {},
+      "pool_size": 2,
+      "concurrency": 4,
+      "warmup_ms": 6350.9,
+      "baseline_serial": {
+        "samples": 8,
+        "wall_ms": 55864.91,
+        "qps": 0.14,
+        "mean_ms": 6983.11,
+        "min_ms": 6838.33,
+        "p50_ms": 6921.42,
+        "p95_ms": 7241.58,
+        "p99_ms": 7265.0,
+        "max_ms": 7270.85
+      },
+      "pool_serial": {
+        "samples": 40,
+        "wall_ms": 161.27,
+        "qps": 248.04,
+        "mean_ms": 4.03,
+        "min_ms": 3.49,
+        "p50_ms": 3.74,
+        "p95_ms": 5.05,
+        "p99_ms": 5.15,
+        "max_ms": 5.15
+      },
+      "pool_concurrent": {
+        "samples": 40,
+        "wall_ms": 76.27,
+        "qps": 524.44,
+        "mean_ms": 7.08,
+        "min_ms": 5.66,
+        "p50_ms": 6.55,
+        "p95_ms": 9.49,
+        "p99_ms": 10.42,
+        "max_ms": 10.69
+      },
+      "improvement_serial": {
+        "p50": {
+          "reduction_pct": 99.95,
+          "speedup": 1850.65
+        },
+        "p95": {
+          "reduction_pct": 99.93,
+          "speedup": 1433.98
+        },
+        "mean": {
+          "reduction_pct": 99.94,
+          "speedup": 1732.78
+        }
+      },
+      "pool_metrics": {
+        "running": true,
+        "pool_size": 2,
+        "active_sessions": 2,
+        "total_calls": 80,
+        "reused_calls": 80,
+        "cold_starts": 2,
+        "reconnects": 0,
+        "failed_calls": 0,
+        "reuse_rate": 1.0
+      }
+    }
+  ]
+}
