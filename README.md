@@ -1,4 +1,4 @@
-# 电商数据分析与业务辅助 Agent（E-commerce Analysis Agent）
+# 电商数据分析与业务辅助 Agent（Ecommerce data Agent）
 
 面向电商**商品、订单与买家评价**经营分析场景构建的**全栈多智能体分析与决策系统**。针对通用大模型在业务问答中常见的 **SQL 统计口径幻觉、长文本多模态细节漏召回、多轮追问意图漂移、高危写操作不可控及工具调用高延迟** 等工程痛点，基于 **FastAPI + LangGraph + MCP + ChromaDB + Okapi BM25 + MySQL + SQLite WAL + Vue 3** 实现从自然语言分析到人机协同审批的完整闭环。
 
